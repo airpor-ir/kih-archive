@@ -1,0 +1,2946 @@
+{
+  "arrivals": {
+    "193197": {
+      "flight_number": "RAI7543",
+      "airline": {
+        "en": "Raimon",
+        "fa": "رایمون"
+      },
+      "airport": {
+        "en": "Yazd",
+        "fa": "یزد"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T07:55:00",
+      "estimated": "2026-12-29T09:08:00",
+      "actual": "2026-12-29T09:19:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (09:50)",
+        "fa": "پایان تحویل بار (۰۹:۵۰)"
+      },
+      "belt": "1",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193272": {
+      "flight_number": "KIS7055",
+      "airline": {
+        "en": "Kish Air",
+        "fa": "کیش"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T08:05:00",
+      "estimated": "2026-12-29T09:03:00",
+      "actual": "2026-12-29T09:05:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (09:36)",
+        "fa": "پایان تحویل بار (۰۹:۳۶)"
+      },
+      "belt": "3",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193248": {
+      "flight_number": "QSM1224",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T08:30:00",
+      "estimated": "2026-12-29T08:46:00",
+      "actual": "2026-12-29T08:47:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (09:18)",
+        "fa": "پایان تحویل بار (۰۹:۱۸)"
+      },
+      "belt": "7",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193230": {
+      "flight_number": "TKN3100",
+      "airline": {
+        "en": "Fly Kish",
+        "fa": "فلای کیش"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T09:00:00",
+      "estimated": "2026-12-29T09:21:00",
+      "actual": "2026-12-29T09:22:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (09:56)",
+        "fa": "پایان تحویل بار (۰۹:۵۶)"
+      },
+      "belt": "7, 5",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193014": {
+      "flight_number": "FPI7406",
+      "airline": {
+        "en": "Fly Persia",
+        "fa": "فلای پرشیا"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T09:10:00",
+      "estimated": "2026-12-29T09:30:00",
+      "actual": "2026-12-29T09:14:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (09:25)",
+        "fa": "پایان تحویل بار (۰۹:۲۵)"
+      },
+      "belt": "5, 7",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193040": {
+      "flight_number": "KRU2511",
+      "airline": {
+        "en": "Karun",
+        "fa": "کارون"
+      },
+      "airport": {
+        "en": "Ahvaz",
+        "fa": "اهواز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T09:10:00",
+      "estimated": "2026-12-29T08:58:00",
+      "actual": "2026-12-29T08:52:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (09:23)",
+        "fa": "پایان تحویل بار (۰۹:۲۳)"
+      },
+      "belt": "2",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193201": {
+      "flight_number": "RAI7520",
+      "airline": {
+        "en": "Raimon",
+        "fa": "رایمون"
+      },
+      "airport": {
+        "en": "Kerman",
+        "fa": "کرمان"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T09:25:00",
+      "estimated": "2026-12-29T08:41:00",
+      "actual": "2026-12-29T08:39:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (09:11)",
+        "fa": "پایان تحویل بار (۰۹:۱۱)"
+      },
+      "belt": "5",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "192948": {
+      "flight_number": "AXV7722",
+      "airline": {
+        "en": "Ava Air",
+        "fa": "آوا"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T10:10:00",
+      "estimated": "2026-12-29T10:10:00",
+      "actual": "2026-12-29T10:12:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (10:44)",
+        "fa": "پایان تحویل بار (۱۰:۴۴)"
+      },
+      "belt": "3",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193054": {
+      "flight_number": "IZG4030",
+      "airline": {
+        "en": "Zagros",
+        "fa": "زاگرس"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T10:45:00",
+      "estimated": "2026-12-29T10:45:00",
+      "actual": "2026-12-29T10:43:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (11:15)",
+        "fa": "پایان تحویل بار (۱۱:۱۵)"
+      },
+      "belt": "5",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193246": {
+      "flight_number": "QSM1228",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T11:00:00",
+      "estimated": "2026-12-29T11:10:00",
+      "actual": "2026-12-29T11:12:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (11:43)",
+        "fa": "پایان تحویل بار (۱۱:۴۳)"
+      },
+      "belt": "7",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193223": {
+      "flight_number": "TBZ5659",
+      "airline": {
+        "en": "Ata",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T11:40:00",
+      "estimated": "2026-12-29T12:09:00",
+      "actual": "2026-12-29T12:19:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (12:51)",
+        "fa": "پایان تحویل بار (۱۲:۵۱)"
+      },
+      "belt": "4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193276": {
+      "flight_number": "INA6724",
+      "airline": {
+        "en": "Air1 Air",
+        "fa": "اروان"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T11:45:00",
+      "estimated": "2026-12-29T11:55:00",
+      "actual": "2026-12-29T12:05:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (12:36)",
+        "fa": "پایان تحویل بار (۱۲:۳۶)"
+      },
+      "belt": "3",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "192374": {
+      "flight_number": "PYA2364",
+      "airline": {
+        "en": "Pouya Air",
+        "fa": "پویا"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T11:50:00",
+      "estimated": "2026-12-29T12:05:00",
+      "actual": "2026-12-29T12:13:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (12:44)",
+        "fa": "پایان تحویل بار (۱۲:۴۴)"
+      },
+      "belt": "7",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193134": {
+      "flight_number": "MRJ2853",
+      "airline": {
+        "en": "Meraj",
+        "fa": "معراج"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T12:00:00",
+      "estimated": "2026-12-29T12:00:00",
+      "actual": "2026-12-29T12:09:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (12:40)",
+        "fa": "پایان تحویل بار (۱۲:۴۰)"
+      },
+      "belt": "5",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193074": {
+      "flight_number": "SHI4345",
+      "airline": {
+        "en": "Fly Sepehran",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T12:10:00",
+      "estimated": "2026-12-29T12:15:00",
+      "actual": "2026-12-29T12:30:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (13:02)",
+        "fa": "پایان تحویل بار (۱۳:۰۲)"
+      },
+      "belt": "6",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193075": {
+      "flight_number": "SHI4312",
+      "airline": {
+        "en": "Fly Sepehran",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T12:15:00",
+      "estimated": "2026-12-29T12:15:00",
+      "actual": "2026-12-29T12:25:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (12:56)",
+        "fa": "پایان تحویل بار (۱۲:۵۶)"
+      },
+      "belt": "1",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193096": {
+      "flight_number": "IRA3376",
+      "airline": {
+        "en": "Iran Air",
+        "fa": "ایران ایر"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T12:15:00",
+      "estimated": "2026-12-29T11:55:00",
+      "actual": "2026-12-29T11:59:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (12:30)",
+        "fa": "پایان تحویل بار (۱۲:۳۰)"
+      },
+      "belt": "2",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193042": {
+      "flight_number": "KRU2524",
+      "airline": {
+        "en": "Karun",
+        "fa": "کارون"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T12:30:00",
+      "estimated": "2026-12-29T12:20:00",
+      "actual": "2026-12-29T12:34:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (13:08)",
+        "fa": "پایان تحویل بار (۱۳:۰۸)"
+      },
+      "belt": "8",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193076": {
+      "flight_number": "SHI5574",
+      "airline": {
+        "en": "Fly Sepehran",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Rasht",
+        "fa": "رشت"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T13:05:00",
+      "estimated": "2026-12-29T12:55:00",
+      "actual": "2026-12-29T12:47:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (13:18)",
+        "fa": "پایان تحویل بار (۱۳:۱۸)"
+      },
+      "belt": "3",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193288": {
+      "flight_number": "TBN6261",
+      "airline": {
+        "en": "Taban",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T13:05:00",
+      "estimated": "2026-12-29T14:10:00",
+      "actual": "2026-12-29T14:13:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (14:44)",
+        "fa": "پایان تحویل بار (۱۴:۴۴)"
+      },
+      "belt": "5",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193120": {
+      "flight_number": "MEH4202",
+      "airline": {
+        "en": "Mehr",
+        "fa": "مهر"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T13:15:00",
+      "estimated": "2026-12-29T13:05:00",
+      "actual": "2026-12-29T12:56:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (13:27)",
+        "fa": "پایان تحویل بار (۱۳:۲۷)"
+      },
+      "belt": "5",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193254": {
+      "flight_number": "QSM1346",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم"
+      },
+      "airport": {
+        "en": "Abadan",
+        "fa": "آبادان"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T13:15:00",
+      "estimated": "2026-12-29T13:10:00",
+      "actual": "2026-12-29T13:01:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (13:33)",
+        "fa": "پایان تحویل بار (۱۳:۳۳)"
+      },
+      "belt": "2",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193266": {
+      "flight_number": "KIS7005",
+      "airline": {
+        "en": "Kish Air",
+        "fa": "کیش"
+      },
+      "airport": {
+        "en": "Kerman",
+        "fa": "کرمان"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T13:30:00",
+      "estimated": "2026-12-29T13:20:00",
+      "actual": "2026-12-29T13:15:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (13:46)",
+        "fa": "پایان تحویل بار (۱۳:۴۶)"
+      },
+      "belt": "7",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193232": {
+      "flight_number": "TKN3135",
+      "airline": {
+        "en": "Fly Kish",
+        "fa": "فلای کیش"
+      },
+      "airport": {
+        "en": "Isfahan",
+        "fa": "اصفهان"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T13:40:00",
+      "estimated": "2026-12-29T14:00:00",
+      "actual": "2026-12-29T14:03:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (14:34)",
+        "fa": "پایان تحویل بار (۱۴:۳۴)"
+      },
+      "belt": "3",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193016": {
+      "flight_number": "FPI7448",
+      "airline": {
+        "en": "Fly Persia",
+        "fa": "فلای پرشیا"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T15:30:00",
+      "estimated": "2026-12-29T15:10:00",
+      "actual": "2026-12-29T15:10:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (15:55)",
+        "fa": "پایان تحویل بار (۱۵:۵۵)"
+      },
+      "belt": "5",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193079": {
+      "flight_number": "SHI5566",
+      "airline": {
+        "en": "Fly Sepehran",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Ahvaz",
+        "fa": "اهواز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T15:30:00",
+      "estimated": "2026-12-29T15:20:00",
+      "actual": "2026-12-29T15:23:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (16:12)",
+        "fa": "پایان تحویل بار (۱۶:۱۲)"
+      },
+      "belt": "3, 2",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193115": {
+      "flight_number": "IRM1023",
+      "airline": {
+        "en": "Mahan",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T15:30:00",
+      "estimated": "2026-12-29T15:35:00",
+      "actual": "2026-12-29T15:35:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (17:00)",
+        "fa": "پایان تحویل بار (۱۷:۰۰)"
+      },
+      "belt": "2, 3",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193270": {
+      "flight_number": "KIS7025",
+      "airline": {
+        "en": "Kish Air",
+        "fa": "کیش"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T15:35:00",
+      "estimated": "2026-12-29T15:45:00",
+      "actual": "2026-12-29T15:42:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (16:13)",
+        "fa": "پایان تحویل بار (۱۶:۱۳)"
+      },
+      "belt": "7",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193225": {
+      "flight_number": "TBZ5654",
+      "airline": {
+        "en": "Ata",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Isfahan",
+        "fa": "اصفهان"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T16:00:00",
+      "estimated": "2026-12-29T16:50:00",
+      "actual": "2026-12-29T16:53:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (17:24)",
+        "fa": "پایان تحویل بار (۱۷:۲۴)"
+      },
+      "belt": "5",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "192950": {
+      "flight_number": "AXV7750",
+      "airline": {
+        "en": "Ava Air",
+        "fa": "آوا"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T16:10:00",
+      "estimated": "2026-12-29T16:10:00",
+      "actual": "2026-12-29T16:08:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (16:40)",
+        "fa": "پایان تحویل بار (۱۶:۴۰)"
+      },
+      "belt": "5",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "192384": {
+      "flight_number": "PYA2366",
+      "airline": {
+        "en": "Pouya Air",
+        "fa": "پویا"
+      },
+      "airport": {
+        "en": "Birjand",
+        "fa": "بیرجند"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T16:25:00",
+      "estimated": "2026-12-29T17:10:00",
+      "actual": "2026-12-29T17:20:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (17:51)",
+        "fa": "پایان تحویل بار (۱۷:۵۱)"
+      },
+      "belt": "3",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193199": {
+      "flight_number": "RAI7530",
+      "airline": {
+        "en": "Raimon",
+        "fa": "رایمون"
+      },
+      "airport": {
+        "en": "Isfahan",
+        "fa": "اصفهان"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T16:35:00",
+      "estimated": "2026-12-29T16:55:00",
+      "actual": "2026-12-29T17:01:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (17:32)",
+        "fa": "پایان تحویل بار (۱۷:۳۲)"
+      },
+      "belt": "2",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193098": {
+      "flight_number": "IRA3348",
+      "airline": {
+        "en": "Iran Air",
+        "fa": "ایران ایر"
+      },
+      "airport": {
+        "en": "Abadan",
+        "fa": "آبادان"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T17:35:00",
+      "estimated": "2026-12-29T17:50:00",
+      "actual": "2026-12-29T17:48:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (18:19)",
+        "fa": "پایان تحویل بار (۱۸:۱۹)"
+      },
+      "belt": "5",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193221": {
+      "flight_number": "IRZ8249",
+      "airline": {
+        "en": "Saha",
+        "fa": "ساها"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T18:00:00",
+      "estimated": "2026-12-29T18:30:00",
+      "actual": "2026-12-29T18:28:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (19:00)",
+        "fa": "پایان تحویل بار (۱۹:۰۰)"
+      },
+      "belt": "1",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193081": {
+      "flight_number": "SHI4335",
+      "airline": {
+        "en": "Fly Sepehran",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T18:20:00",
+      "estimated": "2026-12-29T19:05:00",
+      "actual": "2026-12-29T19:16:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (19:47)",
+        "fa": "پایان تحویل بار (۱۹:۴۷)"
+      },
+      "belt": "5",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193136": {
+      "flight_number": "MRJ2860",
+      "airline": {
+        "en": "Meraj",
+        "fa": "معراج"
+      },
+      "airport": {
+        "en": "Tabriz",
+        "fa": "تبریز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T18:30:00",
+      "estimated": "2026-12-29T19:45:00",
+      "actual": "2026-12-29T19:45:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (20:16)",
+        "fa": "پایان تحویل بار (۲۰:۱۶)"
+      },
+      "belt": "6",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "192896": {
+      "flight_number": "ATS6112",
+      "airline": {
+        "en": "Atlas Air",
+        "fa": "اطلس"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T18:40:00",
+      "estimated": "2026-12-29T19:15:00",
+      "actual": "2026-12-29T19:20:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (19:52)",
+        "fa": "پایان تحویل بار (۱۹:۵۲)"
+      },
+      "belt": "7",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193274": {
+      "flight_number": "KIS7081",
+      "airline": {
+        "en": "Kish Air",
+        "fa": "کیش"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T19:00:00",
+      "estimated": "2026-12-29T18:55:00",
+      "actual": "2026-12-29T18:55:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (19:26)",
+        "fa": "پایان تحویل بار (۱۹:۲۶)"
+      },
+      "belt": "3",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193203": {
+      "flight_number": "RAI7562",
+      "airline": {
+        "en": "Raimon",
+        "fa": "رایمون"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T19:15:00",
+      "estimated": "2026-12-29T19:00:00",
+      "actual": "2026-12-29T19:02:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (19:33)",
+        "fa": "پایان تحویل بار (۱۹:۳۳)"
+      },
+      "belt": "1",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193268": {
+      "flight_number": "KIS7137",
+      "airline": {
+        "en": "Kish Air",
+        "fa": "کیش"
+      },
+      "airport": {
+        "en": "Rasht",
+        "fa": "رشت"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T19:30:00",
+      "estimated": "2026-12-29T19:20:00",
+      "actual": "2026-12-29T19:26:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (19:57)",
+        "fa": "پایان تحویل بار (۱۹:۵۷)"
+      },
+      "belt": "4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193234": {
+      "flight_number": "TKN3110",
+      "airline": {
+        "en": "Fly Kish",
+        "fa": "فلای کیش"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T19:40:00",
+      "estimated": "2026-12-29T20:05:00",
+      "actual": "2026-12-29T20:03:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (20:34)",
+        "fa": "پایان تحویل بار (۲۰:۳۴)"
+      },
+      "belt": "5",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193258": {
+      "flight_number": "VRH5820",
+      "airline": {
+        "en": "Varesh",
+        "fa": "وارش"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T20:15:00",
+      "estimated": "2026-12-29T20:20:00",
+      "actual": "2026-12-29T20:19:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
+      },
+      "board_status": {
+        "en": "BAGGAGE CLOSED (20:50)",
+        "fa": "پایان تحویل بار (۲۰:۵۰)"
+      },
+      "belt": "4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  },
+  "departures": {
+    "193198": {
+      "flight_number": "RAI7544",
+      "airline": {
+        "en": "Raimon",
+        "fa": "رایمون"
+      },
+      "airport": {
+        "en": "Yazd",
+        "fa": "یزد"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T08:35:00",
+      "estimated": "2026-12-29T09:40:00",
+      "actual": "2026-12-29T10:16:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (10:16)",
+        "fa": "پرواز کرد (۱۰:۱۶)"
+      },
+      "gate": "2",
+      "check_in_text": "25",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193251": {
+      "flight_number": "QSM1347",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم"
+      },
+      "airport": {
+        "en": "Abadan",
+        "fa": "آبادان"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T09:30:00",
+      "estimated": null,
+      "actual": "2026-12-29T09:37:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (09:37)",
+        "fa": "پرواز کرد (۰۹:۳۷)"
+      },
+      "gate": "1",
+      "check_in_text": "29, 30",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193041": {
+      "flight_number": "KRU2525",
+      "airline": {
+        "en": "Karun",
+        "fa": "کارون"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T10:00:00",
+      "estimated": null,
+      "actual": "2026-12-29T09:46:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (09:46)",
+        "fa": "پرواز کرد (۰۹:۴۶)"
+      },
+      "gate": "2",
+      "check_in_text": "39, 40",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193231": {
+      "flight_number": "TKN3134",
+      "airline": {
+        "en": "Fly Kish",
+        "fa": "فلای کیش"
+      },
+      "airport": {
+        "en": "Isfahan",
+        "fa": "اصفهان"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T10:00:00",
+      "estimated": null,
+      "actual": "2026-12-29T10:38:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (10:38)",
+        "fa": "پرواز کرد (۱۰:۳۸)"
+      },
+      "gate": "5",
+      "check_in_text": "35, 36",
+      "id_control": "5, 6",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193264": {
+      "flight_number": "KIS7006",
+      "airline": {
+        "en": "Kish Air",
+        "fa": "کیش"
+      },
+      "airport": {
+        "en": "Kerman",
+        "fa": "کرمان"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T10:00:00",
+      "estimated": null,
+      "actual": "2026-12-29T10:07:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (10:07)",
+        "fa": "پرواز کرد (۱۰:۰۷)"
+      },
+      "gate": "2",
+      "check_in_text": "9, 10",
+      "id_control": "1, 2",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193202": {
+      "flight_number": "RAI7521",
+      "airline": {
+        "en": "Raimon",
+        "fa": "رایمون"
+      },
+      "airport": {
+        "en": "Kerman",
+        "fa": "کرمان"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T10:05:00",
+      "estimated": null,
+      "actual": "2026-12-29T10:00:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (10:00)",
+        "fa": "پرواز کرد (۱۰:۰۰)"
+      },
+      "gate": "1",
+      "check_in_text": "32",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193015": {
+      "flight_number": "FPI7449",
+      "airline": {
+        "en": "Fly Persia",
+        "fa": "فلای پرشیا"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T10:10:00",
+      "estimated": null,
+      "actual": "2026-12-29T10:29:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (10:29)",
+        "fa": "پرواز کرد (۱۰:۲۹)"
+      },
+      "gate": "6",
+      "check_in_text": "43, 44, 45",
+      "id_control": "5, 6",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "192949": {
+      "flight_number": "AXV7723",
+      "airline": {
+        "en": "Ava Air",
+        "fa": "آوا"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T11:10:00",
+      "estimated": null,
+      "actual": "2026-12-29T11:18:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (11:18)",
+        "fa": "پرواز کرد (۱۱:۱۸)"
+      },
+      "gate": "8",
+      "check_in_text": "28, 27",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193247": {
+      "flight_number": "QSM1229",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T11:45:00",
+      "estimated": null,
+      "actual": "2026-12-29T12:37:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (12:37)",
+        "fa": "پرواز کرد (۱۲:۳۷)"
+      },
+      "gate": "1",
+      "check_in_text": "37, 38",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193055": {
+      "flight_number": "IZG4031",
+      "airline": {
+        "en": "Zagros",
+        "fa": "زاگرس"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T12:00:00",
+      "estimated": null,
+      "actual": "2026-12-29T12:31:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (12:31)",
+        "fa": "پرواز کرد (۱۲:۳۱)"
+      },
+      "gate": "9",
+      "check_in_text": "45, 46",
+      "id_control": "5, 6",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193224": {
+      "flight_number": "TBZ5653",
+      "airline": {
+        "en": "Ata",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Isfahan",
+        "fa": "اصفهان"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T12:30:00",
+      "estimated": "2026-12-29T13:00:00",
+      "actual": "2026-12-29T13:34:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (13:34)",
+        "fa": "پرواز کرد (۱۳:۳۴)"
+      },
+      "gate": "10",
+      "check_in_text": "33, 34",
+      "id_control": "5, 6",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193273": {
+      "flight_number": "KIS7024",
+      "airline": {
+        "en": "Kish Air",
+        "fa": "کیش"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T12:30:00",
+      "estimated": "2026-12-29T13:15:00",
+      "actual": "2026-12-29T13:41:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (13:41)",
+        "fa": "پرواز کرد (۱۳:۴۱)"
+      },
+      "gate": "4",
+      "check_in_text": "13, 14, 15",
+      "id_control": "1, 2",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "192379": {
+      "flight_number": "PYA2365",
+      "airline": {
+        "en": "Pouya Air",
+        "fa": "پویا"
+      },
+      "airport": {
+        "en": "Birjand",
+        "fa": "بیرجند"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T12:40:00",
+      "estimated": null,
+      "actual": "2026-12-29T13:44:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (13:44)",
+        "fa": "پرواز کرد (۱۳:۴۴)"
+      },
+      "gate": "2",
+      "check_in_text": "29, 30",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193277": {
+      "flight_number": "INA6725",
+      "airline": {
+        "en": "Air1 Air",
+        "fa": "اروان"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T12:45:00",
+      "estimated": null,
+      "actual": "2026-12-29T13:26:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (13:26)",
+        "fa": "پرواز کرد (۱۳:۲۶)"
+      },
+      "gate": "7",
+      "check_in_text": "41, 42, 43",
+      "id_control": "5, 6",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193097": {
+      "flight_number": "IRA3349",
+      "airline": {
+        "en": "Iran Air",
+        "fa": "ایران ایر"
+      },
+      "airport": {
+        "en": "Abadan",
+        "fa": "آبادان"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T13:00:00",
+      "estimated": null,
+      "actual": "2026-12-29T13:06:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (13:06)",
+        "fa": "پرواز کرد (۱۳:۰۶)"
+      },
+      "gate": "1",
+      "check_in_text": "25, 26",
+      "id_control": "4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193135": {
+      "flight_number": "MRJ2861",
+      "airline": {
+        "en": "Meraj",
+        "fa": "معراج"
+      },
+      "airport": {
+        "en": "Tabriz",
+        "fa": "تبریز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T13:00:00",
+      "estimated": null,
+      "actual": "2026-12-29T14:03:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (14:03)",
+        "fa": "پرواز کرد (۱۴:۰۳)"
+      },
+      "gate": "11",
+      "check_in_text": "39, 40",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193077": {
+      "flight_number": "SHI4313",
+      "airline": {
+        "en": "Fly Sepehran",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T13:05:00",
+      "estimated": null,
+      "actual": "2026-12-29T13:58:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (13:58)",
+        "fa": "پرواز کرد (۱۳:۵۸)"
+      },
+      "gate": "5",
+      "check_in_text": "7, 8, 9",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193078": {
+      "flight_number": "SHI4344",
+      "airline": {
+        "en": "Fly Sepehran",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T13:10:00",
+      "estimated": null,
+      "actual": "2026-12-29T14:09:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (14:09)",
+        "fa": "پرواز کرد (۱۴:۰۹)"
+      },
+      "gate": "6",
+      "check_in_text": "3, 4, 5",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193043": {
+      "flight_number": "KRU2510",
+      "airline": {
+        "en": "Karun",
+        "fa": "کارون"
+      },
+      "airport": {
+        "en": "Ahvaz",
+        "fa": "اهواز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T13:20:00",
+      "estimated": null,
+      "actual": "2026-12-29T13:51:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (13:51)",
+        "fa": "پرواز کرد (۱۳:۵۱)"
+      },
+      "gate": "2",
+      "check_in_text": "31, 32",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193255": {
+      "flight_number": "QSM1225",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T14:00:00",
+      "estimated": null,
+      "actual": "2026-12-29T14:24:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (14:24)",
+        "fa": "پرواز کرد (۱۴:۲۴)"
+      },
+      "gate": "1",
+      "check_in_text": "27, 28",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193289": {
+      "flight_number": "TBN6262",
+      "airline": {
+        "en": "Taban",
+        "fa": "تابان"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T14:00:00",
+      "estimated": null,
+      "actual": "2026-12-29T15:06:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (15:06)",
+        "fa": "پرواز کرد (۱۵:۰۶)"
+      },
+      "gate": "1",
+      "check_in_text": "43, 44",
+      "id_control": "5, 6",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193080": {
+      "flight_number": "SHI4365",
+      "airline": {
+        "en": "Fly Sepehran",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T14:05:00",
+      "estimated": null,
+      "actual": "2026-12-29T14:16:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (14:16)",
+        "fa": "پرواز کرد (۱۴:۱۶)"
+      },
+      "gate": "8",
+      "check_in_text": "2, 3, 4",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193121": {
+      "flight_number": "MEH4203",
+      "airline": {
+        "en": "Mehr",
+        "fa": "مهر"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T14:15:00",
+      "estimated": null,
+      "actual": "2026-12-29T14:32:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (14:32)",
+        "fa": "پرواز کرد (۱۴:۳۲)"
+      },
+      "gate": "9",
+      "check_in_text": "37, 38, 36",
+      "id_control": "5, 6",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193267": {
+      "flight_number": "KIS7136",
+      "airline": {
+        "en": "Kish Air",
+        "fa": "کیش"
+      },
+      "airport": {
+        "en": "Rasht",
+        "fa": "رشت"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T14:30:00",
+      "estimated": null,
+      "actual": "2026-12-29T14:38:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (14:38)",
+        "fa": "پرواز کرد (۱۴:۳۸)"
+      },
+      "gate": "2",
+      "check_in_text": "13, 14",
+      "id_control": "1, 2",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193233": {
+      "flight_number": "TKN3101",
+      "airline": {
+        "en": "Fly Kish",
+        "fa": "فلای کیش"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T14:40:00",
+      "estimated": null,
+      "actual": "2026-12-29T15:15:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (15:15)",
+        "fa": "پرواز کرد (۱۵:۱۵)"
+      },
+      "gate": "11",
+      "check_in_text": "33, 34, 32",
+      "id_control": "5, 6",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193017": {
+      "flight_number": "FPI7407",
+      "airline": {
+        "en": "Fly Persia",
+        "fa": "فلای پرشیا"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T16:30:00",
+      "estimated": null,
+      "actual": "2026-12-29T16:33:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (16:33)",
+        "fa": "پرواز کرد (۱۶:۳۳)"
+      },
+      "gate": "5",
+      "check_in_text": "30, 29",
+      "id_control": "5, 6",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193082": {
+      "flight_number": "SHI5567",
+      "airline": {
+        "en": "Fly Sepehran",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Ahvaz",
+        "fa": "اهواز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T16:30:00",
+      "estimated": null,
+      "actual": "2026-12-29T16:27:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (16:27)",
+        "fa": "پرواز کرد (۱۶:۲۷)"
+      },
+      "gate": "4",
+      "check_in_text": "4, 3",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193114": {
+      "flight_number": "IRM1022",
+      "airline": {
+        "en": "Mahan",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T17:00:00",
+      "estimated": null,
+      "actual": "2026-12-29T17:30:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (17:30)",
+        "fa": "پرواز کرد (۱۷:۳۰)"
+      },
+      "gate": "9",
+      "check_in_text": "10, 9, 8, 7",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193226": {
+      "flight_number": "TBZ5660",
+      "airline": {
+        "en": "Ata",
+        "fa": "آتا"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T17:00:00",
+      "estimated": null,
+      "actual": "2026-12-29T18:00:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (18:00)",
+        "fa": "پرواز کرد (۱۸:۰۰)"
+      },
+      "gate": "10",
+      "check_in_text": "45, 46, 47, 44",
+      "id_control": "5, 6",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "192951": {
+      "flight_number": "AXV7751",
+      "airline": {
+        "en": "Ava Air",
+        "fa": "آوا"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T17:05:00",
+      "estimated": null,
+      "actual": "2026-12-29T17:13:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (17:13)",
+        "fa": "پرواز کرد (۱۷:۱۳)"
+      },
+      "gate": "11",
+      "check_in_text": "36, 35",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "192389": {
+      "flight_number": "PYA2367",
+      "airline": {
+        "en": "Pouya Air",
+        "fa": "پویا"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T17:15:00",
+      "estimated": null,
+      "actual": "2026-12-29T19:03:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (19:03)",
+        "fa": "پرواز کرد (۱۹:۰۳)"
+      },
+      "gate": "1",
+      "check_in_text": "39, 40",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193200": {
+      "flight_number": "RAI7531",
+      "airline": {
+        "en": "Raimon",
+        "fa": "رایمون"
+      },
+      "airport": {
+        "en": "Isfahan",
+        "fa": "اصفهان"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T17:15:00",
+      "estimated": "2026-12-29T17:45:00",
+      "actual": "2026-12-29T17:52:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (17:52)",
+        "fa": "پرواز کرد (۱۷:۵۲)"
+      },
+      "gate": "2",
+      "check_in_text": "31, 32",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193099": {
+      "flight_number": "IRA3377",
+      "airline": {
+        "en": "Iran Air",
+        "fa": "ایران ایر"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T18:25:00",
+      "estimated": null,
+      "actual": "2026-12-29T18:34:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (18:34)",
+        "fa": "پرواز کرد (۱۸:۳۴)"
+      },
+      "gate": "2",
+      "check_in_text": "25, 26",
+      "id_control": "4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193222": {
+      "flight_number": "IRZ8248",
+      "airline": {
+        "en": "Saha",
+        "fa": "ساها"
+      },
+      "airport": {
+        "en": "Najaf",
+        "fa": "نجف"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T19:00:00",
+      "estimated": null,
+      "actual": "2026-12-29T19:36:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (19:36)",
+        "fa": "پرواز کرد (۱۹:۳۶)"
+      },
+      "gate": null,
+      "check_in_text": "9, 7",
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193083": {
+      "flight_number": "SHI4334",
+      "airline": {
+        "en": "Fly Sepehran",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T19:20:00",
+      "estimated": "2026-12-29T20:00:00",
+      "actual": "2026-12-29T20:20:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (20:20)",
+        "fa": "پرواز کرد (۲۰:۲۰)"
+      },
+      "gate": "4",
+      "check_in_text": "27, 28",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193137": {
+      "flight_number": "MRJ2852",
+      "airline": {
+        "en": "Meraj",
+        "fa": "معراج"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T19:30:00",
+      "estimated": "2026-12-29T20:20:00",
+      "actual": "2026-12-29T20:56:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (20:56)",
+        "fa": "پرواز کرد (۲۰:۵۶)"
+      },
+      "gate": "9",
+      "check_in_text": "43, 44, 42",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "192897": {
+      "flight_number": "ATS6113",
+      "airline": {
+        "en": "Atlas Air",
+        "fa": "اطلس"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T19:40:00",
+      "estimated": null,
+      "actual": "2026-12-29T20:27:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (20:27)",
+        "fa": "پرواز کرد (۲۰:۲۷)"
+      },
+      "gate": "8",
+      "check_in_text": "47, 48",
+      "id_control": "5, 6",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193204": {
+      "flight_number": "RAI7563",
+      "airline": {
+        "en": "Raimon",
+        "fa": "رایمون"
+      },
+      "airport": {
+        "en": "Shiraz",
+        "fa": "شیراز"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T19:55:00",
+      "estimated": null,
+      "actual": "2026-12-29T19:54:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (19:54)",
+        "fa": "پرواز کرد (۱۹:۵۴)"
+      },
+      "gate": "2",
+      "check_in_text": "37",
+      "id_control": "3, 4",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193275": {
+      "flight_number": "KIS7080",
+      "airline": {
+        "en": "Kish Air",
+        "fa": "کیش"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T20:20:00",
+      "estimated": null,
+      "actual": "2026-12-29T20:37:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (20:37)",
+        "fa": "پرواز کرد (۲۰:۳۷)"
+      },
+      "gate": "10",
+      "check_in_text": "13, 14",
+      "id_control": "1, 2",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193235": {
+      "flight_number": "TKN3111",
+      "airline": {
+        "en": "Fly Kish",
+        "fa": "فلای کیش"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T20:40:00",
+      "estimated": null,
+      "actual": "2026-12-29T21:09:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (21:09)",
+        "fa": "پرواز کرد (۲۱:۰۹)"
+      },
+      "gate": "5",
+      "check_in_text": "33, 34",
+      "id_control": "5, 6",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193259": {
+      "flight_number": "VRH5821",
+      "airline": {
+        "en": "Varesh",
+        "fa": "وارش"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T21:15:00",
+      "estimated": null,
+      "actual": "2026-12-29T21:33:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (21:33)",
+        "fa": "پرواز کرد (۲۱:۳۳)"
+      },
+      "gate": "11",
+      "check_in_text": "42, 41",
+      "id_control": "5, 6",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "193271": {
+      "flight_number": "KIS7052",
+      "airline": {
+        "en": "Kish Air",
+        "fa": "کیش"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-29T21:50:00",
+      "estimated": null,
+      "actual": "2026-12-29T21:56:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (21:56)",
+        "fa": "پرواز کرد (۲۱:۵۶)"
+      },
+      "gate": "4",
+      "check_in_text": "15, 14, 13",
+      "id_control": "1, 2",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  }
+}

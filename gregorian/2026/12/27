@@ -1,0 +1,41 @@
+{
+  "arrivals": {},
+  "departures": {
+    "193189": {
+      "flight_number": "KIS7052",
+      "airline": {
+        "en": "Kish Air",
+        "fa": "کیش"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": null,
+      "scheduled": "2026-12-27T21:20:00",
+      "estimated": null,
+      "actual": "2026-12-27T21:26:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
+      "remark": {
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
+      },
+      "board_status": {
+        "en": "DEPARTED (21:26)",
+        "fa": "پرواز کرد (۲۱:۲۶)"
+      },
+      "gate": "6",
+      "check_in_text": "13, 14, 15",
+      "id_control": "1, 2",
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T21:17:31+03:30",
+      "last_seen": "2026-12-30T21:17:31+03:30",
+      "gone_at": "2026-12-30T21:39:30+03:30",
+      "history": []
+    }
+  }
+}
