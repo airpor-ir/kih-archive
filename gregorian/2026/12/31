@@ -4536,12 +4536,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (30 , 29 ) | ID Control (3 , 4)",
-        "fa": "پذیرش (۳۰ ، ۲۹ ) | تشخیص هویت (۳ ، ۴)"
+        "en": "CHECK IN (30 , 29 ) | ID Control (3 , 4) | GATE (2)",
+        "fa": "پذیرش (۳۰ ، ۲۹ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۲)"
       },
       "gate": "2",
       "check_in_text": "30, 29",
@@ -4595,6 +4595,31 @@
             "id_control": [
               null,
               "3, 4"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T14:12:47+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (30 , 29 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۳۰ ، ۲۹ ) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "CHECK IN (30 , 29 ) | ID Control (3 , 4) | GATE (2)",
+                "fa": "پذیرش (۳۰ ، ۲۹ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۲)"
+              }
             ]
           }
         }
