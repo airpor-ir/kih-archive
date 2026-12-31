@@ -6535,11 +6535,11 @@
         "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (27 , 28) | ID Control (3 , 4)",
-        "fa": "پذیرش (۲۷ ، ۲۸ ) | تشخیص هویت (۳ ، ۴)"
+        "en": "CHECK IN (27 , 28 , 29 ) | ID Control (3 , 4)",
+        "fa": "پذیرش (۲۷ ، ۲۸ ، ۲۹ ) | تشخیص هویت (۳ ، ۴)"
       },
       "gate": "4",
-      "check_in_text": "27, 28",
+      "check_in_text": "27, 28, 29",
       "id_control": "3, 4",
       "board_registration": null,
       "board_aircraft": null,
@@ -6590,6 +6590,25 @@
             "id_control": [
               null,
               "3, 4"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:41:55+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": "CHECK IN (27 , 28) | ID Control (3 , 4)",
+                "fa": "پذیرش (۲۷ ، ۲۸ ) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "CHECK IN (27 , 28 , 29 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۲۷ ، ۲۸ ، ۲۹ ) | تشخیص هویت (۳ ، ۴)"
+              }
+            ],
+            "check_in_text": [
+              "27, 28",
+              "27, 28, 29"
             ]
           }
         }
