@@ -3497,12 +3497,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage",
-        "fa": "تحویل بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
       },
       "board_status": {
-        "en": "Baggage (4)",
-        "fa": "تحویل بار (۴)"
+        "en": "BAGGAGE CLOSED (20:45)",
+        "fa": "پایان تحویل بار (۲۰:۴۵)"
       },
       "belt": "4",
       "board_registration": null,
@@ -3621,6 +3621,31 @@
             "belt": [
               null,
               "4"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:52:06+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Baggage (4)",
+                "fa": "تحویل بار (۴)"
+              },
+              {
+                "en": "BAGGAGE CLOSED (20:45)",
+                "fa": "پایان تحویل بار (۲۰:۴۵)"
+              }
             ]
           }
         }
@@ -8020,15 +8045,18 @@
       "flight_type": null,
       "scheduled": "2026-12-31T19:15:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T20:41:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
       "remark": {
         "en": "Ready to Depart",
         "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "Ready For Departure",
-        "fa": "آماده پرواز"
+        "en": "DEPARTED (20:41)",
+        "fa": "پرواز کرد (۲۰:۴۱)"
       },
       "gate": "5",
       "check_in_text": "31, 32, 33",
@@ -8245,6 +8273,32 @@
               {
                 "en": "Ready For Departure",
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:52:06+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T20:41:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "DEPARTED (20:41)",
+                "fa": "پرواز کرد (۲۰:۴۱)"
               }
             ]
           }
