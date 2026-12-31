@@ -2216,12 +2216,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage",
-        "fa": "تحویل بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
       },
       "board_status": {
-        "en": "Baggage (5)",
-        "fa": "تحویل بار (۵)"
+        "en": "BAGGAGE CLOSED (16:00)",
+        "fa": "پایان تحویل بار (۱۶:۰۰)"
       },
       "belt": "5",
       "board_registration": null,
@@ -2302,6 +2302,31 @@
               "5"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T16:02:11+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Baggage (5)",
+                "fa": "تحویل بار (۵)"
+              },
+              {
+                "en": "BAGGAGE CLOSED (16:00)",
+                "fa": "پایان تحویل بار (۱۶:۰۰)"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2324,12 +2349,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage",
-        "fa": "تحویل بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
       },
       "board_status": {
-        "en": "Baggage (1 )",
-        "fa": "تحویل بار (۱ )"
+        "en": "BAGGAGE CLOSED (15:56)",
+        "fa": "پایان تحویل بار (۱۵:۵۶)"
       },
       "belt": "1",
       "board_registration": null,
@@ -2381,6 +2406,31 @@
               "1"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T16:02:11+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Baggage (1 )",
+                "fa": "تحویل بار (۱ )"
+              },
+              {
+                "en": "BAGGAGE CLOSED (15:56)",
+                "fa": "پایان تحویل بار (۱۵:۵۶)"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2403,12 +2453,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage",
-        "fa": "تحویل بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
       },
       "board_status": {
-        "en": "Baggage (3)",
-        "fa": "تحویل بار (۳)"
+        "en": "BAGGAGE CLOSED (15:52)",
+        "fa": "پایان تحویل بار (۱۵:۵۲)"
       },
       "belt": "3",
       "board_registration": null,
@@ -2489,6 +2539,31 @@
               "3"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T16:02:11+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Baggage (3)",
+                "fa": "تحویل بار (۳)"
+              },
+              {
+                "en": "BAGGAGE CLOSED (15:52)",
+                "fa": "پایان تحویل بار (۱۵:۵۲)"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2504,16 +2579,16 @@
       },
       "flight_type": null,
       "scheduled": "2026-12-31T16:30:00",
-      "estimated": null,
+      "estimated": "2026-12-31T16:45:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "ARRIVAL AT (16:45)",
+        "fa": "اعلام ورود (۱۶:۴۵)"
       },
       "belt": null,
       "board_registration": null,
@@ -2521,7 +2596,41 @@
       "first_seen": "2026-12-30T21:17:31+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T16:02:11+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T16:45:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "ARRIVAL AT (16:45)",
+                "fa": "اعلام ورود (۱۶:۴۵)"
+              }
+            ]
+          }
+        }
+      ]
     },
     "193312": {
       "flight_number": "DZD9449",
@@ -5487,15 +5596,18 @@
       "flight_type": null,
       "scheduled": "2026-12-31T15:05:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T15:55:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
       "remark": {
         "en": "Ready to Depart",
         "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "Ready For Departure",
-        "fa": "آماده پرواز"
+        "en": "DEPARTED (15:55)",
+        "fa": "پرواز کرد (۱۵:۵۵)"
       },
       "gate": "6",
       "check_in_text": "6, 5, 7",
@@ -5642,6 +5754,32 @@
               {
                 "en": "Ready For Departure",
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:02:11+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T15:55:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "DEPARTED (15:55)",
+                "fa": "پرواز کرد (۱۵:۵۵)"
               }
             ]
           }
@@ -5867,12 +6005,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (46 , 45 ) | ID Control (3 , 4)",
-        "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۳ ، ۴)"
+        "en": "CHECK IN (46 , 45 ) | ID Control (3 , 4) | GATE (1)",
+        "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۱)"
       },
       "gate": "1",
       "check_in_text": "46, 45",
@@ -5951,6 +6089,31 @@
             "id_control": [
               null,
               "3, 4"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:02:11+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (46 , 45 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "CHECK IN (46 , 45 ) | ID Control (3 , 4) | GATE (1)",
+                "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۱)"
+              }
             ]
           }
         }
