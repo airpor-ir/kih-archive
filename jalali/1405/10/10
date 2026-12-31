@@ -142,16 +142,16 @@
       },
       "flight_type": null,
       "scheduled": "2026-12-31T08:50:00",
-      "estimated": null,
+      "estimated": "2026-12-31T08:50:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "ARRIVAL AT (08:50)",
+        "fa": "اعلام ورود (۰۸:۵۰)"
       },
       "belt": null,
       "board_registration": null,
@@ -159,7 +159,41 @@
       "first_seen": "2026-12-30T21:17:31+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T07:42:44+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T08:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "ARRIVAL AT (08:50)",
+                "fa": "اعلام ورود (۰۸:۵۰)"
+              }
+            ]
+          }
+        }
+      ]
     },
     "193044": {
       "flight_number": "KRU2598",
@@ -1028,16 +1062,16 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش"
+        "en": "ID Control",
+        "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (30 , 29 )",
-        "fa": "پذیرش (۳۰ ، ۲۹ )"
+        "en": "CHECK IN (30 , 29 , 28) | ID Control (5 , 6)",
+        "fa": "پذیرش (۳۰ ، ۲۹ ، ۲۸ ) | تشخیص هویت (۵ ، ۶)"
       },
       "gate": "5",
-      "check_in_text": "30, 29",
-      "id_control": null,
+      "check_in_text": "30, 29, 28",
+      "id_control": "5, 6",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
@@ -1083,6 +1117,39 @@
             "check_in_text": [
               null,
               "30, 29"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T07:42:44+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              },
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (30 , 29 )",
+                "fa": "پذیرش (۳۰ ، ۲۹ )"
+              },
+              {
+                "en": "CHECK IN (30 , 29 , 28) | ID Control (5 , 6)",
+                "fa": "پذیرش (۳۰ ، ۲۹ ، ۲۸ ) | تشخیص هویت (۵ ، ۶)"
+              }
+            ],
+            "check_in_text": [
+              "30, 29",
+              "30, 29, 28"
+            ],
+            "id_control": [
+              null,
+              "5, 6"
             ]
           }
         }
