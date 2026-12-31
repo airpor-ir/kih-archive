@@ -5799,15 +5799,18 @@
       "flight_type": null,
       "scheduled": "2026-12-31T15:30:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T16:05:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
       "remark": {
         "en": "Ready to Depart",
         "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "Ready For Departure",
-        "fa": "آماده پرواز"
+        "en": "DEPARTED (16:05)",
+        "fa": "پرواز کرد (۱۶:۰۵)"
       },
       "gate": "10",
       "check_in_text": "42, 41, 43",
@@ -5986,6 +5989,32 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T16:11:59+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T16:05:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "DEPARTED (16:05)",
+                "fa": "پرواز کرد (۱۶:۰۵)"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6005,12 +6034,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "درب خروج"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (46 , 45 ) | ID Control (3 , 4) | GATE (1)",
-        "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۱)"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "1",
       "check_in_text": "46, 45",
@@ -6116,6 +6145,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T16:11:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (46 , 45 ) | ID Control (3 , 4) | GATE (1)",
+                "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۱)"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6135,12 +6189,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (2 , 3 , 4 ) | ID Control (3 , 4)",
-        "fa": "پذیرش (۲ ، ۳ ، ۴ ) | تشخیص هویت (۳ ، ۴)"
+        "en": "CHECK IN (2 , 3 , 4 ) | ID Control (3 , 4) | GATE (7)",
+        "fa": "پذیرش (۲ ، ۳ ، ۴ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۷ )"
       },
       "gate": "7",
       "check_in_text": "2, 3, 4",
@@ -6221,6 +6275,31 @@
               "3, 4"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T16:11:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (2 , 3 , 4 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۲ ، ۳ ، ۴ ) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "CHECK IN (2 , 3 , 4 ) | ID Control (3 , 4) | GATE (7)",
+                "fa": "پذیرش (۲ ، ۳ ، ۴ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۷ )"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6244,11 +6323,11 @@
         "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (9 , 10 , 11 , 12 ) | ID Control (3 , 4)",
-        "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ، ۱۲) | تشخیص هویت (۳ ، ۴)"
+        "en": "CHECK IN (9 , 10 , 11 , 12 , 13) | ID Control (3 , 4)",
+        "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ، ۱۲ ، ۱۳ ) | تشخیص هویت (۳ ، ۴)"
       },
       "gate": "9",
-      "check_in_text": "9, 10, 11, 12",
+      "check_in_text": "9, 10, 11, 12, 13",
       "id_control": "3, 4",
       "board_registration": null,
       "board_aircraft": null,
@@ -6301,6 +6380,25 @@
               "3, 4"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T16:11:59+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": "CHECK IN (9 , 10 , 11 , 12 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ، ۱۲) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "CHECK IN (9 , 10 , 11 , 12 , 13) | ID Control (3 , 4)",
+                "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ، ۱۲ ، ۱۳ ) | تشخیص هویت (۳ ، ۴)"
+              }
+            ],
+            "check_in_text": [
+              "9, 10, 11, 12",
+              "9, 10, 11, 12, 13"
+            ]
+          }
         }
       ]
     },
@@ -6318,18 +6416,18 @@
       "scheduled": "2026-12-31T17:30:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "ID Control",
+        "fa": "تشخیص هویت"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "CHECK IN (27 , 28) | ID Control (3 , 4)",
+        "fa": "پذیرش (۲۷ ، ۲۸ ) | تشخیص هویت (۳ ، ۴)"
       },
       "gate": "4",
-      "check_in_text": null,
-      "id_control": null,
+      "check_in_text": "27, 28",
+      "id_control": "3, 4",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
@@ -6342,6 +6440,43 @@
             "gate": [
               null,
               "4"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:11:59+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "CHECK IN (27 , 28) | ID Control (3 , 4)",
+                "fa": "پذیرش (۲۷ ، ۲۸ ) | تشخیص هویت (۳ ، ۴)"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "27, 28"
+            ],
+            "id_control": [
+              null,
+              "3, 4"
             ]
           }
         }
