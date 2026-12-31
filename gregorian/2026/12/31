@@ -3291,16 +3291,19 @@
       },
       "flight_type": null,
       "scheduled": "2026-12-31T19:00:00",
-      "estimated": null,
+      "estimated": "2026-12-31T20:10:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "اعلام ورود"
+      },
       "board_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "ARRIVAL AT (20:10) | Delayed",
+        "fa": "اعلام ورود (۲۰:۱۰) | تاخیر دارد"
       },
       "belt": null,
       "board_registration": null,
@@ -3330,6 +3333,32 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T19:02:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T20:10:00"
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "ARRIVAL AT (20:10) | Delayed",
+                "fa": "اعلام ورود (۲۰:۱۰) | تاخیر دارد"
               }
             ]
           }
@@ -7306,19 +7335,16 @@
       },
       "flight_type": null,
       "scheduled": "2026-12-31T19:00:00",
-      "estimated": "2026-12-31T20:00:00",
+      "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "Delayed",
-        "fa": "اعلام تاخیر"
-      },
+      "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (25 , 26) | ID Control (4) | Delayed Until (20:00)",
-        "fa": "پذیرش (۲۵ ، ۲۶ ) | تشخیص هویت (۴) | اعلام تاخیر (۲۰:۰۰)"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "2",
       "check_in_text": "25, 26",
@@ -7422,6 +7448,42 @@
               {
                 "en": "CHECK IN (25 , 26) | ID Control (4) | Delayed Until (20:00)",
                 "fa": "پذیرش (۲۵ ، ۲۶ ) | تشخیص هویت (۴) | اعلام تاخیر (۲۰:۰۰)"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T19:02:00+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T20:00:00",
+              null
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "اعلام تاخیر"
+              },
+              null
+            ],
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (25 , 26) | ID Control (4) | Delayed Until (20:00)",
+                "fa": "پذیرش (۲۵ ، ۲۶ ) | تشخیص هویت (۴) | اعلام تاخیر (۲۰:۰۰)"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
               }
             ]
           }
