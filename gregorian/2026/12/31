@@ -6759,12 +6759,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "درب خروج"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (27 , 28 , 29 ) | ID Control (3 , 4) | GATE (4 )",
-        "fa": "پذیرش (۲۷ ، ۲۸ ، ۲۹ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۴)"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "4",
       "check_in_text": "27, 28, 29",
@@ -6861,6 +6861,31 @@
               {
                 "en": "CHECK IN (27 , 28 , 29 ) | ID Control (3 , 4) | GATE (4 )",
                 "fa": "پذیرش (۲۷ ، ۲۸ ، ۲۹ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۴)"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T17:41:58+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (27 , 28 , 29 ) | ID Control (3 , 4) | GATE (4 )",
+                "fa": "پذیرش (۲۷ ، ۲۸ ، ۲۹ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۴)"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
               }
             ]
           }
