@@ -2852,12 +2852,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage",
-        "fa": "تحویل بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
       },
       "board_status": {
-        "en": "Baggage (6)",
-        "fa": "تحویل بار (۶)"
+        "en": "BAGGAGE CLOSED (19:54)",
+        "fa": "پایان تحویل بار (۱۹:۵۴)"
       },
       "belt": "6",
       "board_registration": null,
@@ -2980,6 +2980,31 @@
             "belt": [
               null,
               "6"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:02:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Baggage (6)",
+                "fa": "تحویل بار (۶)"
+              },
+              {
+                "en": "BAGGAGE CLOSED (19:54)",
+                "fa": "پایان تحویل بار (۱۹:۵۴)"
+              }
             ]
           }
         }
@@ -7933,12 +7958,12 @@
         "fa": "اعلام تاخیر"
       },
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (31 , 32 , 33 ) | ID Control (5 , 6) | Delayed Until (20:00)",
-        "fa": "پذیرش (۳۱ ، ۳۲ ، ۳۳ ) | تشخیص هویت (۵ ، ۶) | اعلام تاخیر (۲۰:۰۰)"
+        "en": "CHECK IN (31 , 32 , 33 ) | ID Control (5 , 6) | GATE (5 ) | Delayed Until (20:00)",
+        "fa": "پذیرش (۳۱ ، ۳۲ ، ۳۳ ) | تشخیص هویت (۵ ، ۶) | درب خروج ( ۵ ) | اعلام تاخیر (۲۰:۰۰)"
       },
       "gate": "5",
       "check_in_text": "31, 32, 33",
@@ -8045,6 +8070,31 @@
               "5, 6"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T20:02:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (31 , 32 , 33 ) | ID Control (5 , 6) | Delayed Until (20:00)",
+                "fa": "پذیرش (۳۱ ، ۳۲ ، ۳۳ ) | تشخیص هویت (۵ ، ۶) | اعلام تاخیر (۲۰:۰۰)"
+              },
+              {
+                "en": "CHECK IN (31 , 32 , 33 ) | ID Control (5 , 6) | GATE (5 ) | Delayed Until (20:00)",
+                "fa": "پذیرش (۳۱ ، ۳۲ ، ۳۳ ) | تشخیص هویت (۵ ، ۶) | درب خروج ( ۵ ) | اعلام تاخیر (۲۰:۰۰)"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8064,12 +8114,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (39 , 40 ) | ID Control (3 , 4)",
-        "fa": "پذیرش (۳۹ ، ۴۰ ) | تشخیص هویت (۳ ، ۴)"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "2",
       "check_in_text": "39, 40",
@@ -8173,6 +8223,31 @@
             "id_control": [
               null,
               "3, 4"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:02:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (39 , 40 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۳۹ ، ۴۰ ) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              }
             ]
           }
         }
