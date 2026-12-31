@@ -1946,16 +1946,16 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش"
+        "en": "ID Control",
+        "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (14 , 13)",
-        "fa": "پذیرش (۱۴ ، ۱۳ )"
+        "en": "CHECK IN (14 , 13) | ID Control (1 , 2)",
+        "fa": "پذیرش (۱۴ ، ۱۳ ) | تشخیص هویت (۱ ، ۲)"
       },
       "gate": "2",
       "check_in_text": "14, 13",
-      "id_control": null,
+      "id_control": "1, 2",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
@@ -2001,6 +2001,35 @@
             "check_in_text": [
               null,
               "14, 13"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T09:52:41+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              },
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (14 , 13)",
+                "fa": "پذیرش (۱۴ ، ۱۳ )"
+              },
+              {
+                "en": "CHECK IN (14 , 13) | ID Control (1 , 2)",
+                "fa": "پذیرش (۱۴ ، ۱۳ ) | تشخیص هویت (۱ ، ۲)"
+              }
+            ],
+            "id_control": [
+              null,
+              "1, 2"
             ]
           }
         }
