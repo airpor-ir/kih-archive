@@ -293,16 +293,16 @@
       },
       "flight_type": null,
       "scheduled": "2026-12-31T09:30:00",
-      "estimated": null,
+      "estimated": "2026-12-31T09:30:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "ARRIVAL AT (09:30)",
+        "fa": "اعلام ورود (۰۹:۳۰)"
       },
       "belt": null,
       "board_registration": null,
@@ -310,7 +310,41 @@
       "first_seen": "2026-12-30T21:17:31+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T08:42:46+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T09:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "ARRIVAL AT (09:30)",
+                "fa": "اعلام ورود (۰۹:۳۰)"
+              }
+            ]
+          }
+        }
+      ]
     },
     "193367": {
       "flight_number": "RAI7558",
