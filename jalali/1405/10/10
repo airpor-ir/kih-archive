@@ -2719,12 +2719,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage",
-        "fa": "تحویل بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
       },
       "board_status": {
-        "en": "Baggage (6)",
-        "fa": "تحویل بار (۶)"
+        "en": "BAGGAGE CLOSED (17:45)",
+        "fa": "پایان تحویل بار (۱۷:۴۵)"
       },
       "belt": "6",
       "board_registration": null,
@@ -2805,6 +2805,31 @@
               "6"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T17:52:05+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Baggage (6)",
+                "fa": "تحویل بار (۶)"
+              },
+              {
+                "en": "BAGGAGE CLOSED (17:45)",
+                "fa": "پایان تحویل بار (۱۷:۴۵)"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2823,13 +2848,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "belt": null,
       "board_registration": null,
@@ -2837,7 +2862,33 @@
       "first_seen": "2026-12-30T21:17:31+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T17:52:05+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "193104": {
       "flight_number": "IRA3384",
@@ -7023,19 +7074,22 @@
       },
       "flight_type": null,
       "scheduled": "2026-12-31T19:15:00",
-      "estimated": null,
+      "estimated": "2026-12-31T20:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "اعلام تاخیر"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش"
+      },
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "CHECK IN (31 , 32 ) | Delayed Until (20:00)",
+        "fa": "پذیرش (۳۱ ، ۳۲ ) | اعلام تاخیر (۲۰:۰۰)"
       },
       "gate": "5",
-      "check_in_text": null,
+      "check_in_text": "31, 32",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
@@ -7049,6 +7103,46 @@
             "gate": [
               null,
               "5"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T17:52:05+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T20:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "اعلام تاخیر"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "CHECK IN (31 , 32 ) | Delayed Until (20:00)",
+                "fa": "پذیرش (۳۱ ، ۳۲ ) | اعلام تاخیر (۲۰:۰۰)"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "31, 32"
             ]
           }
         }
