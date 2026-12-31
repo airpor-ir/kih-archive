@@ -3119,12 +3119,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage",
-        "fa": "تحویل بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
       },
       "board_status": {
-        "en": "Baggage (3)",
-        "fa": "تحویل بار (۳)"
+        "en": "BAGGAGE CLOSED (19:12)",
+        "fa": "پایان تحویل بار (۱۹:۱۲)"
       },
       "belt": "3",
       "board_registration": null,
@@ -3205,6 +3205,31 @@
               "3"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T19:22:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Baggage (3)",
+                "fa": "تحویل بار (۳)"
+              },
+              {
+                "en": "BAGGAGE CLOSED (19:12)",
+                "fa": "پایان تحویل بار (۱۹:۱۲)"
+              }
+            ]
+          }
         }
       ]
     },
@@ -3227,14 +3252,14 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Estimated Landing",
-        "fa": "اعلام ورود"
+        "en": "Baggage",
+        "fa": "تحویل بار"
       },
       "board_status": {
-        "en": "LANDING (19:10)",
-        "fa": "نشست (۱۹:۱۰)"
+        "en": "Baggage (4)",
+        "fa": "تحویل بار (۴)"
       },
-      "belt": null,
+      "belt": "4",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
@@ -3326,6 +3351,35 @@
                 "en": "LANDING (19:10)",
                 "fa": "نشست (۱۹:۱۰)"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T19:22:03+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "LANDING (19:10)",
+                "fa": "نشست (۱۹:۱۰)"
+              },
+              {
+                "en": "Baggage (4)",
+                "fa": "تحویل بار (۴)"
+              }
+            ],
+            "belt": [
+              null,
+              "4"
             ]
           }
         }
@@ -7407,15 +7461,18 @@
       "flight_type": null,
       "scheduled": "2026-12-31T19:00:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T19:14:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
       "remark": {
         "en": "Ready to Depart",
         "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "Ready For Departure",
-        "fa": "آماده پرواز"
+        "en": "DEPARTED (19:14)",
+        "fa": "پرواز کرد (۱۹:۱۴)"
       },
       "gate": "2",
       "check_in_text": "25, 26",
@@ -7555,6 +7612,32 @@
               {
                 "en": "Ready For Departure",
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T19:22:03+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T19:14:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "DEPARTED (19:14)",
+                "fa": "پرواز کرد (۱۹:۱۴)"
               }
             ]
           }
