@@ -152,12 +152,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage",
-        "fa": "تحویل بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
       },
       "board_status": {
-        "en": "Baggage (6)",
-        "fa": "تحویل بار (۶)"
+        "en": "BAGGAGE CLOSED (09:01)",
+        "fa": "پایان تحویل بار (۰۹:۰۱)"
       },
       "belt": "6",
       "board_registration": null,
@@ -238,6 +238,31 @@
               "6"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T09:02:36+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Baggage (6)",
+                "fa": "تحویل بار (۶)"
+              },
+              {
+                "en": "BAGGAGE CLOSED (09:01)",
+                "fa": "پایان تحویل بار (۰۹:۰۱)"
+              }
+            ]
+          }
         }
       ]
     },
@@ -254,17 +279,20 @@
       "flight_type": null,
       "scheduled": "2026-12-31T08:50:00",
       "estimated": "2026-12-31T08:50:00",
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T08:54:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Estimated Landing",
-        "fa": "اعلام ورود"
+        "en": "Baggage",
+        "fa": "تحویل بار"
       },
       "board_status": {
-        "en": "ARRIVAL AT (08:50)",
-        "fa": "اعلام ورود (۰۸:۵۰)"
+        "en": "Baggage (3)",
+        "fa": "تحویل بار (۳)"
       },
-      "belt": null,
+      "belt": "3",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
@@ -301,6 +329,46 @@
                 "en": "ARRIVAL AT (08:50)",
                 "fa": "اعلام ورود (۰۸:۵۰)"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T09:02:36+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T08:54:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "ARRIVAL AT (08:50)",
+                "fa": "اعلام ورود (۰۸:۵۰)"
+              },
+              {
+                "en": "Baggage (3)",
+                "fa": "تحویل بار (۳)"
+              }
+            ],
+            "belt": [
+              null,
+              "3"
             ]
           }
         }
@@ -1102,12 +1170,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "درب خروج"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (26 , 25 ) | ID Control (5 , 6) | GATE (4 )",
-        "fa": "پذیرش (۲۶ ، ۲۵ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۴)"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "4",
       "check_in_text": "26, 25",
@@ -1210,6 +1278,31 @@
               {
                 "en": "CHECK IN (26 , 25 ) | ID Control (5 , 6) | GATE (4 )",
                 "fa": "پذیرش (۲۶ ، ۲۵ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۴)"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T09:02:36+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (26 , 25 ) | ID Control (5 , 6) | GATE (4 )",
+                "fa": "پذیرش (۲۶ ، ۲۵ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۴)"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
               }
             ]
           }
@@ -1446,16 +1539,16 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش"
+        "en": "ID Control",
+        "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (38 , 37 )",
-        "fa": "پذیرش (۳۸ ، ۳۷ )"
+        "en": "CHECK IN (38 , 37 ) | ID Control (3 , 4)",
+        "fa": "پذیرش (۳۸ ، ۳۷ ) | تشخیص هویت (۳ ، ۴)"
       },
       "gate": "2",
       "check_in_text": "38, 37",
-      "id_control": null,
+      "id_control": "3, 4",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
@@ -1501,6 +1594,35 @@
             "check_in_text": [
               null,
               "38, 37"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T09:02:36+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              },
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (38 , 37 )",
+                "fa": "پذیرش (۳۸ ، ۳۷ )"
+              },
+              {
+                "en": "CHECK IN (38 , 37 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۳۸ ، ۳۷ ) | تشخیص هویت (۳ ، ۴)"
+              }
+            ],
+            "id_control": [
+              null,
+              "3, 4"
             ]
           }
         }
