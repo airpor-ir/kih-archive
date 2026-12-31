@@ -1419,15 +1419,18 @@
       "flight_type": null,
       "scheduled": "2026-12-31T08:45:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T09:36:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
       "remark": {
         "en": "Ready to Depart",
         "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "Ready For Departure",
-        "fa": "آماده پرواز"
+        "en": "DEPARTED (09:36)",
+        "fa": "پرواز کرد (۰۹:۳۶)"
       },
       "gate": "5",
       "check_in_text": "30, 29, 28",
@@ -1562,6 +1565,32 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T09:42:34+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T09:36:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "DEPARTED (09:36)",
+                "fa": "پرواز کرد (۰۹:۳۶)"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1581,12 +1610,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "درب خروج"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (34 , 33 , 32 ) | ID Control (3 , 4) | GATE (6 )",
-        "fa": "پذیرش (۳۴ ، ۳۳ ، ۳۲ ) | تشخیص هویت (۳ ، ۴) | درب خروج ( ۶ )"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "6",
       "check_in_text": "34, 33, 32",
@@ -1689,6 +1718,31 @@
               {
                 "en": "CHECK IN (34 , 33 , 32 ) | ID Control (3 , 4) | GATE (6 )",
                 "fa": "پذیرش (۳۴ ، ۳۳ ، ۳۲ ) | تشخیص هویت (۳ ، ۴) | درب خروج ( ۶ )"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T09:42:34+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (34 , 33 , 32 ) | ID Control (3 , 4) | GATE (6 )",
+                "fa": "پذیرش (۳۴ ، ۳۳ ، ۳۲ ) | تشخیص هویت (۳ ، ۴) | درب خروج ( ۶ )"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
               }
             ]
           }
