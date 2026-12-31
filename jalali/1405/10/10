@@ -3602,12 +3602,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage",
-        "fa": "تحویل بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
       },
       "board_status": {
-        "en": "Baggage (2)",
-        "fa": "تحویل بار ( ۲ )"
+        "en": "BAGGAGE CLOSED (20:02)",
+        "fa": "پایان تحویل بار (۲۰:۰۲)"
       },
       "belt": "2",
       "board_registration": null,
@@ -3686,6 +3686,31 @@
             "belt": [
               null,
               "2"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:11:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Baggage (2)",
+                "fa": "تحویل بار ( ۲ )"
+              },
+              {
+                "en": "BAGGAGE CLOSED (20:02)",
+                "fa": "پایان تحویل بار (۲۰:۰۲)"
+              }
             ]
           }
         }
@@ -7951,19 +7976,16 @@
       },
       "flight_type": null,
       "scheduled": "2026-12-31T19:15:00",
-      "estimated": "2026-12-31T20:00:00",
+      "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "Delayed",
-        "fa": "اعلام تاخیر"
-      },
+      "dispatch_status": null,
       "remark": {
         "en": "Boarding",
         "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (31 , 32 , 33 ) | ID Control (5 , 6) | GATE (5 ) | Delayed Until (20:00)",
-        "fa": "پذیرش (۳۱ ، ۳۲ ، ۳۳ ) | تشخیص هویت (۵ ، ۶) | درب خروج ( ۵ ) | اعلام تاخیر (۲۰:۰۰)"
+        "en": "CHECK IN (31 , 32 , 33 ) | ID Control (5 , 6) | GATE (5 )",
+        "fa": "پذیرش (۳۱ ، ۳۲ ، ۳۳ ) | تشخیص هویت (۵ ، ۶) | درب خروج ( ۵ )"
       },
       "gate": "5",
       "check_in_text": "31, 32, 33",
@@ -8092,6 +8114,32 @@
               {
                 "en": "CHECK IN (31 , 32 , 33 ) | ID Control (5 , 6) | GATE (5 ) | Delayed Until (20:00)",
                 "fa": "پذیرش (۳۱ ، ۳۲ ، ۳۳ ) | تشخیص هویت (۵ ، ۶) | درب خروج ( ۵ ) | اعلام تاخیر (۲۰:۰۰)"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:11:59+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T20:00:00",
+              null
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "اعلام تاخیر"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (31 , 32 , 33 ) | ID Control (5 , 6) | GATE (5 ) | Delayed Until (20:00)",
+                "fa": "پذیرش (۳۱ ، ۳۲ ، ۳۳ ) | تشخیص هویت (۵ ، ۶) | درب خروج ( ۵ ) | اعلام تاخیر (۲۰:۰۰)"
+              },
+              {
+                "en": "CHECK IN (31 , 32 , 33 ) | ID Control (5 , 6) | GATE (5 )",
+                "fa": "پذیرش (۳۱ ، ۳۲ ، ۳۳ ) | تشخیص هویت (۵ ، ۶) | درب خروج ( ۵ )"
               }
             ]
           }
