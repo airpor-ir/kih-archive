@@ -43,16 +43,16 @@
       },
       "flight_type": null,
       "scheduled": "2026-12-31T07:45:00",
-      "estimated": null,
+      "estimated": "2026-12-31T08:30:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "ARRIVAL AT (08:30)",
+        "fa": "اعلام ورود (۰۸:۳۰)"
       },
       "belt": null,
       "board_registration": null,
@@ -60,7 +60,41 @@
       "first_seen": "2026-12-30T21:17:31+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T07:22:39+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T08:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "ARRIVAL AT (08:30)",
+                "fa": "اعلام ورود (۰۸:۳۰)"
+              }
+            ]
+          }
+        }
+      ]
     },
     "193314": {
       "flight_number": "SHI4312",
