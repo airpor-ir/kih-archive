@@ -4601,12 +4601,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (44 , 43 ) | ID Control (5 , 6)",
-        "fa": "پذیرش (۴۴ ، ۴۳) | تشخیص هویت (۵ ، ۶)"
+        "en": "CHECK IN (44 , 43 ) | ID Control (5 , 6) | GATE (11)",
+        "fa": "پذیرش (۴۴ ، ۴۳) | تشخیص هویت (۵ ، ۶) | درب خروج (۱۱)"
       },
       "gate": "11",
       "check_in_text": "44, 43",
@@ -4685,6 +4685,31 @@
             "id_control": [
               null,
               "5, 6"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T15:12:37+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (44 , 43 ) | ID Control (5 , 6)",
+                "fa": "پذیرش (۴۴ ، ۴۳) | تشخیص هویت (۵ ، ۶)"
+              },
+              {
+                "en": "CHECK IN (44 , 43 ) | ID Control (5 , 6) | GATE (11)",
+                "fa": "پذیرش (۴۴ ، ۴۳) | تشخیص هویت (۵ ، ۶) | درب خروج (۱۱)"
+              }
             ]
           }
         }
@@ -5198,12 +5223,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (6 , 5 , 7 ) | ID Control (3 , 4)",
-        "fa": "پذیرش (۶ ، ۵ ، ۷ ) | تشخیص هویت (۳ ، ۴)"
+        "en": "CHECK IN (6 , 5 , 7 ) | ID Control (3 , 4) | GATE (6 )",
+        "fa": "پذیرش (۶ ، ۵ ، ۷ ) | تشخیص هویت (۳ ، ۴) | درب خروج ( ۶ )"
       },
       "gate": "6",
       "check_in_text": "6, 5, 7",
@@ -5303,6 +5328,31 @@
               "3, 4"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T15:12:37+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (6 , 5 , 7 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۶ ، ۵ ، ۷ ) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "CHECK IN (6 , 5 , 7 ) | ID Control (3 , 4) | GATE (6 )",
+                "fa": "پذیرش (۶ ، ۵ ، ۷ ) | تشخیص هویت (۳ ، ۴) | درب خروج ( ۶ )"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5320,14 +5370,17 @@
       "scheduled": "2026-12-31T15:30:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": null,
+      "dispatch_status": {
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
+      },
       "remark": {
         "en": "ID Control",
         "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (42 , 41 , 43 ) | ID Control (5 , 6)",
-        "fa": "پذیرش (۴۲ ، ۴۱ ، ۴۳) | تشخیص هویت (۵ ، ۶)"
+        "en": "CHECK IN (42 , 41 , 43 ) | ID Control (5 , 6) | Delayed",
+        "fa": "پذیرش (۴۲ ، ۴۱ ، ۴۳) | تشخیص هویت (۵ ، ۶) | تاخیر دارد"
       },
       "gate": "10",
       "check_in_text": "42, 41, 43",
@@ -5425,6 +5478,28 @@
             "check_in_text": [
               "42, 41",
               "42, 41, 43"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T15:12:37+03:30",
+          "changes": {
+            "dispatch_status": [
+              null,
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (42 , 41 , 43 ) | ID Control (5 , 6)",
+                "fa": "پذیرش (۴۲ ، ۴۱ ، ۴۳) | تشخیص هویت (۵ ، ۶)"
+              },
+              {
+                "en": "CHECK IN (42 , 41 , 43 ) | ID Control (5 , 6) | Delayed",
+                "fa": "پذیرش (۴۲ ، ۴۱ ، ۴۳) | تشخیص هویت (۵ ، ۶) | تاخیر دارد"
+              }
             ]
           }
         }
