@@ -2903,17 +2903,20 @@
       "flight_type": null,
       "scheduled": "2026-12-31T18:20:00",
       "estimated": "2026-12-31T18:00:00",
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T17:58:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Estimated Landing",
-        "fa": "اعلام ورود"
+        "en": "Baggage",
+        "fa": "تحویل بار"
       },
       "board_status": {
-        "en": "ARRIVAL AT (18:00)",
-        "fa": "اعلام ورود (۱۸:۰۰)"
+        "en": "Baggage (4)",
+        "fa": "تحویل بار (۴)"
       },
-      "belt": null,
+      "belt": "4",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
@@ -2952,6 +2955,46 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T18:02:00+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T17:58:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "ARRIVAL AT (18:00)",
+                "fa": "اعلام ورود (۱۸:۰۰)"
+              },
+              {
+                "en": "Baggage (4)",
+                "fa": "تحویل بار (۴)"
+              }
+            ],
+            "belt": [
+              null,
+              "4"
+            ]
+          }
         }
       ]
     },
@@ -2967,16 +3010,16 @@
       },
       "flight_type": null,
       "scheduled": "2026-12-31T18:30:00",
-      "estimated": null,
+      "estimated": "2026-12-31T18:30:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "ARRIVAL AT (18:30)",
+        "fa": "اعلام ورود (۱۸:۳۰)"
       },
       "belt": null,
       "board_registration": null,
@@ -2984,7 +3027,41 @@
       "first_seen": "2026-12-30T21:17:31+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T18:02:00+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T18:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "ARRIVAL AT (18:30)",
+                "fa": "اعلام ورود (۱۸:۳۰)"
+              }
+            ]
+          }
+        }
+      ]
     },
     "192018": {
       "flight_number": "PYA2304",
@@ -3001,13 +3078,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "belt": null,
       "board_registration": null,
@@ -3015,7 +3092,33 @@
       "first_seen": "2026-12-30T21:17:31+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T18:02:00+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "193449": {
       "flight_number": "KIS7081",
@@ -6959,16 +7062,16 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش"
+        "en": "ID Control",
+        "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (25 , 26)",
-        "fa": "پذیرش (۲۵ ، ۲۶ )"
+        "en": "CHECK IN (25 , 26) | ID Control (4)",
+        "fa": "پذیرش (۲۵ ، ۲۶ ) | تشخیص هویت (۴)"
       },
       "gate": "2",
       "check_in_text": "25, 26",
-      "id_control": null,
+      "id_control": "4",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
@@ -7014,6 +7117,35 @@
             "check_in_text": [
               null,
               "25, 26"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:02:00+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              },
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (25 , 26)",
+                "fa": "پذیرش (۲۵ ، ۲۶ )"
+              },
+              {
+                "en": "CHECK IN (25 , 26) | ID Control (4)",
+                "fa": "پذیرش (۲۵ ، ۲۶ ) | تشخیص هویت (۴)"
+              }
+            ],
+            "id_control": [
+              null,
+              "4"
             ]
           }
         }
@@ -7085,11 +7217,11 @@
         "fa": "پذیرش"
       },
       "board_status": {
-        "en": "CHECK IN (31 , 32 ) | Delayed Until (20:00)",
-        "fa": "پذیرش (۳۱ ، ۳۲ ) | اعلام تاخیر (۲۰:۰۰)"
+        "en": "CHECK IN (31 , 32 , 33 ) | Delayed Until (20:00)",
+        "fa": "پذیرش (۳۱ ، ۳۲ ، ۳۳ ) | اعلام تاخیر (۲۰:۰۰)"
       },
       "gate": "5",
-      "check_in_text": "31, 32",
+      "check_in_text": "31, 32, 33",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
@@ -7145,6 +7277,25 @@
               "31, 32"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T18:02:00+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": "CHECK IN (31 , 32 ) | Delayed Until (20:00)",
+                "fa": "پذیرش (۳۱ ، ۳۲ ) | اعلام تاخیر (۲۰:۰۰)"
+              },
+              {
+                "en": "CHECK IN (31 , 32 , 33 ) | Delayed Until (20:00)",
+                "fa": "پذیرش (۳۱ ، ۳۲ ، ۳۳ ) | اعلام تاخیر (۲۰:۰۰)"
+              }
+            ],
+            "check_in_text": [
+              "31, 32",
+              "31, 32, 33"
+            ]
+          }
         }
       ]
     },
@@ -7163,13 +7314,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "gate": "2",
       "check_in_text": null,
@@ -7186,6 +7337,31 @@
             "gate": [
               null,
               "2"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:02:00+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
             ]
           }
         }
