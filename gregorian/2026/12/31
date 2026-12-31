@@ -811,17 +811,20 @@
       "flight_type": null,
       "scheduled": "2026-12-31T12:00:00",
       "estimated": "2026-12-31T12:20:00",
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T12:16:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Estimated Landing",
-        "fa": "اعلام ورود"
+        "en": "Baggage",
+        "fa": "تحویل بار"
       },
       "board_status": {
-        "en": "ARRIVAL AT (12:20)",
-        "fa": "اعلام ورود (۱۲:۲۰)"
+        "en": "Baggage (3)",
+        "fa": "تحویل بار (۳)"
       },
-      "belt": null,
+      "belt": "3",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
@@ -858,6 +861,46 @@
                 "en": "ARRIVAL AT (12:20)",
                 "fa": "اعلام ورود (۱۲:۲۰)"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T12:22:36+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T12:16:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "ARRIVAL AT (12:20)",
+                "fa": "اعلام ورود (۱۲:۲۰)"
+              },
+              {
+                "en": "Baggage (3)",
+                "fa": "تحویل بار (۳)"
+              }
+            ],
+            "belt": [
+              null,
+              "3"
             ]
           }
         }
@@ -1111,17 +1154,20 @@
       "flight_type": null,
       "scheduled": "2026-12-31T12:30:00",
       "estimated": "2026-12-31T12:20:00",
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T12:20:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Estimated Landing",
-        "fa": "اعلام ورود"
+        "en": "Baggage",
+        "fa": "تحویل بار"
       },
       "board_status": {
-        "en": "ARRIVAL AT (12:20)",
-        "fa": "اعلام ورود (۱۲:۲۰)"
+        "en": "Baggage (1 )",
+        "fa": "تحویل بار (۱ )"
       },
-      "belt": null,
+      "belt": "1",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
@@ -1158,6 +1204,46 @@
                 "en": "ARRIVAL AT (12:20)",
                 "fa": "اعلام ورود (۱۲:۲۰)"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T12:22:36+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T12:20:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "ARRIVAL AT (12:20)",
+                "fa": "اعلام ورود (۱۲:۲۰)"
+              },
+              {
+                "en": "Baggage (1 )",
+                "fa": "تحویل بار (۱ )"
+              }
+            ],
+            "belt": [
+              null,
+              "1"
             ]
           }
         }
@@ -2766,12 +2852,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (46 , 45 ) | ID Control (5 , 6)",
-        "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۵ ، ۶)"
+        "en": "CHECK IN (46 , 45 ) | ID Control (5 , 6) | GATE (8)",
+        "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۸ )"
       },
       "gate": "8",
       "check_in_text": "46, 45",
@@ -2850,6 +2936,31 @@
             "id_control": [
               null,
               "5, 6"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T12:22:36+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (46 , 45 ) | ID Control (5 , 6)",
+                "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۵ ، ۶)"
+              },
+              {
+                "en": "CHECK IN (46 , 45 ) | ID Control (5 , 6) | GATE (8)",
+                "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۸ )"
+              }
             ]
           }
         }
@@ -3079,18 +3190,18 @@
       "scheduled": "2026-12-31T13:15:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "ID Control",
+        "fa": "تشخیص هویت"
       },
-      "remark": null,
       "board_status": {
-        "en": "CHECK IN (40 , 39 )",
-        "fa": "پذیرش (۴۰ ، ۳۹ )"
+        "en": "CHECK IN (40 , 39 ) | ID Control (3)",
+        "fa": "پذیرش (۴۰ ، ۳۹ ) | تشخیص هویت (۳)"
       },
       "gate": "2",
       "check_in_text": "40, 39",
-      "id_control": null,
+      "id_control": "3",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
@@ -3124,6 +3235,39 @@
               "40, 39"
             ]
           }
+        },
+        {
+          "at": "2026-12-31T12:22:36+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (40 , 39 )",
+                "fa": "پذیرش (۴۰ ، ۳۹ )"
+              },
+              {
+                "en": "CHECK IN (40 , 39 ) | ID Control (3)",
+                "fa": "پذیرش (۴۰ ، ۳۹ ) | تشخیص هویت (۳)"
+              }
+            ],
+            "id_control": [
+              null,
+              "3"
+            ]
+          }
         }
       ]
     },
@@ -3144,11 +3288,11 @@
       "dispatch_status": null,
       "remark": {
         "en": "ID Control",
-        "fa": null
+        "fa": "تشخیص هویت"
       },
       "board_status": {
         "en": "CHECK IN (36 , 35 , 34 ) | ID Control (3)",
-        "fa": "پذیرش (۳۶ ، ۳۵ ، ۳۴ )"
+        "fa": "پذیرش (۳۶ ، ۳۵ ، ۳۴ ) | تشخیص هویت (۳)"
       },
       "gate": "6",
       "check_in_text": "36, 35, 34",
@@ -3236,6 +3380,31 @@
             "id_control": [
               null,
               "3"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T12:22:36+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": null
+              },
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (36 , 35 , 34 ) | ID Control (3)",
+                "fa": "پذیرش (۳۶ ، ۳۵ ، ۳۴ )"
+              },
+              {
+                "en": "CHECK IN (36 , 35 , 34 ) | ID Control (3)",
+                "fa": "پذیرش (۳۶ ، ۳۵ ، ۳۴ ) | تشخیص هویت (۳)"
+              }
             ]
           }
         }
