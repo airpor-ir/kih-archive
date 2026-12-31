@@ -1,0 +1,16 @@
+{
+  "arrivals": {},
+  "departures": {
+    "193189": {
+      "flight_number": "KIS7052",
+      "registration": "EP-LCK",
+      "type": "MD82",
+      "icao24": "73306b",
+      "tracked_from": "2026-12-27T21:21:36+03:30",
+      "tracked_to": "2026-12-27T22:58:31+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  }
+}

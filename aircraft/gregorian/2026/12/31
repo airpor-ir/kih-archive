@@ -1,0 +1,176 @@
+{
+  "arrivals": {
+    "193328": {
+      "flight_number": "TKN3100",
+      "registration": "EP-LEF",
+      "type": "B733",
+      "icao24": "7330a6",
+      "tracked_from": "2026-12-31T06:41:05+03:30",
+      "tracked_to": "2026-12-31T06:41:05+03:30",
+      "sources": [
+        "board THR",
+        "flightradar24"
+      ]
+    },
+    "193168": {
+      "flight_number": "MEH4160",
+      "registration": "EP-MRE",
+      "type": "B734",
+      "icao24": "733645",
+      "tracked_from": "2026-12-31T06:59:22+03:30",
+      "tracked_to": "2026-12-31T06:59:22+03:30",
+      "sources": [
+        "board THR",
+        "flightradar24"
+      ]
+    },
+    "193314": {
+      "flight_number": "SHI4312",
+      "registration": "EP-FSA",
+      "type": "B735",
+      "icao24": "731a61",
+      "tracked_from": "2026-12-31T07:19:07+03:30",
+      "tracked_to": "2026-12-31T07:19:07+03:30",
+      "sources": [
+        "board THR",
+        "flightradar24"
+      ]
+    },
+    "193044": {
+      "flight_number": "KRU2598",
+      "registration": "EP-OPI",
+      "type": null,
+      "icao24": "733e09",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "193280": {
+      "flight_number": "IZG4030",
+      "registration": "EP-ZAV",
+      "type": "A320",
+      "icao24": "736836",
+      "tracked_from": "2026-12-31T09:42:01+03:30",
+      "tracked_to": "2026-12-31T09:42:01+03:30",
+      "sources": [
+        "board THR",
+        "flightradar24"
+      ]
+    },
+    "193294": {
+      "flight_number": "MRJ2853",
+      "registration": "EP-SSP",
+      "type": "A319",
+      "icao24": "734e70",
+      "tracked_from": "2026-12-31T11:31:38+03:30",
+      "tracked_to": "2026-12-31T11:31:38+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "193102": {
+      "flight_number": "IRA3376",
+      "registration": "EP-ITJ",
+      "type": "AT76",
+      "icao24": "73268a",
+      "tracked_from": "2026-12-31T11:03:00+03:30",
+      "tracked_to": "2026-12-31T11:03:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "193316": {
+      "flight_number": "SHI4335",
+      "registration": "EP-FSQ",
+      "type": "B735",
+      "icao24": "731a71",
+      "tracked_from": "2026-12-31T11:26:27+03:30",
+      "tracked_to": "2026-12-31T11:26:27+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "193460": {
+      "flight_number": "LMB2008",
+      "registration": "EP-LMA",
+      "type": null,
+      "icao24": "7331a1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "193169": {
+      "flight_number": "MEH4161",
+      "registration": "EP-MRE",
+      "type": null,
+      "icao24": "733645",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "193315": {
+      "flight_number": "SHI4313",
+      "registration": "EP-FSA",
+      "type": "B735",
+      "icao24": "731a61",
+      "tracked_from": "2026-12-31T09:55:11+03:30",
+      "tracked_to": "2026-12-31T09:55:11+03:30",
+      "sources": [
+        "board THR",
+        "flightradar24"
+      ]
+    },
+    "193281": {
+      "flight_number": "IZG4031",
+      "registration": "EP-ZAV",
+      "type": null,
+      "icao24": "736836",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "193331": {
+      "flight_number": "TKN3101",
+      "registration": "EP-LEF",
+      "type": null,
+      "icao24": "7330a6",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "193461": {
+      "flight_number": "LMB2009",
+      "registration": "EP-LMA",
+      "type": null,
+      "icao24": "7331a1",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "193047": {
+      "flight_number": "KRU2599",
+      "registration": "EP-OPI",
+      "type": null,
+      "icao24": "733e09",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
