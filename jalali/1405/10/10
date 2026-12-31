@@ -2909,11 +2909,11 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage",
+        "en": "Baggage Claim Closed",
         "fa": "تحویل بار"
       },
       "board_status": {
-        "en": "Baggage (4)",
+        "en": "BAGGAGE CLOSED (18:31)",
         "fa": "تحویل بار (۴)"
       },
       "belt": "4",
@@ -2993,6 +2993,31 @@
             "belt": [
               null,
               "4"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:31:53+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Baggage (4)",
+                "fa": "تحویل بار (۴)"
+              },
+              {
+                "en": "BAGGAGE CLOSED (18:31)",
+                "fa": "تحویل بار (۴)"
+              }
             ]
           }
         }
@@ -7196,16 +7221,16 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش"
+        "en": "ID Control",
+        "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (35 , 36 )",
-        "fa": "پذیرش (۳۵ ، ۳۶ )"
+        "en": "CHECK IN (35 , 36 ) | ID Control (3)",
+        "fa": "پذیرش (۳۵ ، ۳۶ ) | تشخیص هویت (۳)"
       },
       "gate": "1",
       "check_in_text": "35, 36",
-      "id_control": null,
+      "id_control": "3, 4",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
@@ -7251,6 +7276,35 @@
             "check_in_text": [
               null,
               "35, 36"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:31:53+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              },
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (35 , 36 )",
+                "fa": "پذیرش (۳۵ ، ۳۶ )"
+              },
+              {
+                "en": "CHECK IN (35 , 36 ) | ID Control (3)",
+                "fa": "پذیرش (۳۵ ، ۳۶ ) | تشخیص هویت (۳)"
+              }
+            ],
+            "id_control": [
+              null,
+              "3, 4"
             ]
           }
         }
