@@ -2580,17 +2580,20 @@
       "flight_type": null,
       "scheduled": "2026-12-31T16:30:00",
       "estimated": "2026-12-31T16:45:00",
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T16:49:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Estimated Landing",
-        "fa": "اعلام ورود"
+        "en": "Baggage",
+        "fa": "تحویل بار"
       },
       "board_status": {
-        "en": "ARRIVAL AT (16:45)",
-        "fa": "اعلام ورود (۱۶:۴۵)"
+        "en": "Baggage (4)",
+        "fa": "تحویل بار (۴)"
       },
-      "belt": null,
+      "belt": "4",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
@@ -2627,6 +2630,46 @@
                 "en": "ARRIVAL AT (16:45)",
                 "fa": "اعلام ورود (۱۶:۴۵)"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:51:35+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T16:49:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "ARRIVAL AT (16:45)",
+                "fa": "اعلام ورود (۱۶:۴۵)"
+              },
+              {
+                "en": "Baggage (4)",
+                "fa": "تحویل بار (۴)"
+              }
+            ],
+            "belt": [
+              null,
+              "4"
             ]
           }
         }
@@ -6407,12 +6450,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "درب خروج"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (9 , 10 , 11 , 12 , 13) | ID Control (3 , 4) | GATE (9)",
-        "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ، ۱۲ ، ۱۳ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۹)"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "9",
       "check_in_text": "9, 10, 11, 12, 13",
@@ -6509,6 +6552,31 @@
               {
                 "en": "CHECK IN (9 , 10 , 11 , 12 , 13) | ID Control (3 , 4) | GATE (9)",
                 "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ، ۱۲ ، ۱۳ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۹)"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:51:35+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (9 , 10 , 11 , 12 , 13) | ID Control (3 , 4) | GATE (9)",
+                "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ، ۱۲ ، ۱۳ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۹)"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
               }
             ]
           }
