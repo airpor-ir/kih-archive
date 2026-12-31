@@ -2852,12 +2852,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "درب خروج"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (46 , 45 ) | ID Control (5 , 6) | GATE (8)",
-        "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۸ )"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "8",
       "check_in_text": "46, 45",
@@ -2960,6 +2960,31 @@
               {
                 "en": "CHECK IN (46 , 45 ) | ID Control (5 , 6) | GATE (8)",
                 "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۸ )"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T12:32:47+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (46 , 45 ) | ID Control (5 , 6) | GATE (8)",
+                "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۸ )"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
               }
             ]
           }
