@@ -850,16 +850,16 @@
       },
       "flight_type": null,
       "scheduled": "2026-12-31T12:15:00",
-      "estimated": null,
+      "estimated": "2026-12-31T12:05:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "ARRIVAL AT (12:05)",
+        "fa": "اعلام ورود (۱۲:۰۵)"
       },
       "belt": null,
       "board_registration": null,
@@ -867,7 +867,41 @@
       "first_seen": "2026-12-30T21:17:31+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T11:42:48+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T12:05:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "ARRIVAL AT (12:05)",
+                "fa": "اعلام ورود (۱۲:۰۵)"
+              }
+            ]
+          }
+        }
+      ]
     },
     "193316": {
       "flight_number": "SHI4335",
@@ -881,7 +915,7 @@
       },
       "flight_type": null,
       "scheduled": "2026-12-31T12:15:00",
-      "estimated": "2026-12-31T12:05:00",
+      "estimated": "2026-12-31T12:10:00",
       "actual": null,
       "dispatch_status": null,
       "remark": {
@@ -889,8 +923,8 @@
         "fa": "اعلام ورود"
       },
       "board_status": {
-        "en": "ARRIVAL AT (12:05)",
-        "fa": "اعلام ورود (۱۲:۰۵)"
+        "en": "ARRIVAL AT (12:10)",
+        "fa": "اعلام ورود (۱۲:۱۰)"
       },
       "belt": null,
       "board_registration": null,
@@ -931,6 +965,25 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T11:42:48+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T12:05:00",
+              "2026-12-31T12:10:00"
+            ],
+            "board_status": [
+              {
+                "en": "ARRIVAL AT (12:05)",
+                "fa": "اعلام ورود (۱۲:۰۵)"
+              },
+              {
+                "en": "ARRIVAL AT (12:10)",
+                "fa": "اعلام ورود (۱۲:۱۰)"
+              }
+            ]
+          }
         }
       ]
     },
@@ -946,16 +999,16 @@
       },
       "flight_type": null,
       "scheduled": "2026-12-31T12:30:00",
-      "estimated": null,
+      "estimated": "2026-12-31T12:20:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "ARRIVAL AT (12:20)",
+        "fa": "اعلام ورود (۱۲:۲۰)"
       },
       "belt": null,
       "board_registration": null,
@@ -963,7 +1016,41 @@
       "first_seen": "2026-12-30T21:17:31+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T11:42:48+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T12:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "ARRIVAL AT (12:20)",
+                "fa": "اعلام ورود (۱۲:۲۰)"
+              }
+            ]
+          }
+        }
+      ]
     },
     "193170": {
       "flight_number": "MEH4202",
@@ -2671,17 +2758,17 @@
       "scheduled": "2026-12-31T12:55:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "CHECK IN (26 , 25 )",
+        "fa": "پذیرش (۲۶ ، ۲۵ )"
       },
       "gate": "1",
-      "check_in_text": null,
+      "check_in_text": "26, 25",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
@@ -2695,6 +2782,39 @@
             "gate": [
               null,
               "1"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T11:42:48+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "CHECK IN (26 , 25 )",
+                "fa": "پذیرش (۲۶ ، ۲۵ )"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "26, 25"
             ]
           }
         }
