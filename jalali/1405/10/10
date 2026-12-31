@@ -6065,15 +6065,18 @@
       "flight_type": null,
       "scheduled": "2026-12-31T16:00:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T16:24:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
       "remark": {
         "en": "Ready to Depart",
         "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "Ready For Departure",
-        "fa": "آماده پرواز"
+        "en": "DEPARTED (16:24)",
+        "fa": "پرواز کرد (۱۶:۲۴)"
       },
       "gate": "1",
       "check_in_text": "46, 45",
@@ -6201,6 +6204,32 @@
               {
                 "en": "Ready For Departure",
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:32:14+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T16:24:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "DEPARTED (16:24)",
+                "fa": "پرواز کرد (۱۶:۲۴)"
               }
             ]
           }
@@ -6378,12 +6407,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (9 , 10 , 11 , 12 , 13) | ID Control (3 , 4)",
-        "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ، ۱۲ ، ۱۳ ) | تشخیص هویت (۳ ، ۴)"
+        "en": "CHECK IN (9 , 10 , 11 , 12 , 13) | ID Control (3 , 4) | GATE (9)",
+        "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ، ۱۲ ، ۱۳ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۹)"
       },
       "gate": "9",
       "check_in_text": "9, 10, 11, 12, 13",
@@ -6456,6 +6485,31 @@
             "check_in_text": [
               "9, 10, 11, 12",
               "9, 10, 11, 12, 13"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:32:14+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (9 , 10 , 11 , 12 , 13) | ID Control (3 , 4)",
+                "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ، ۱۲ ، ۱۳ ) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "CHECK IN (9 , 10 , 11 , 12 , 13) | ID Control (3 , 4) | GATE (9)",
+                "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ، ۱۲ ، ۱۳ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۹)"
+              }
             ]
           }
         }
