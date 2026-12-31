@@ -8020,18 +8020,15 @@
       "flight_type": null,
       "scheduled": "2026-12-31T19:15:00",
       "estimated": null,
-      "actual": "2026-12-31T20:19:00",
-      "dispatch_status": {
-        "en": "Departed",
-        "fa": "پرواز کرد"
-      },
+      "actual": null,
+      "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "درب خروج"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "DEPARTED (20:19)",
-        "fa": "پرواز کرد (۲۰:۱۹)"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "5",
       "check_in_text": "31, 32, 33",
@@ -8215,6 +8212,42 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T20:32:37+03:30",
+          "changes": {
+            "actual": [
+              "2026-12-31T20:19:00",
+              null
+            ],
+            "dispatch_status": [
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              },
+              null
+            ],
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "DEPARTED (20:19)",
+                "fa": "پرواز کرد (۲۰:۱۹)"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8231,15 +8264,18 @@
       "flight_type": null,
       "scheduled": "2026-12-31T19:40:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T20:19:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
       "remark": {
         "en": "Ready to Depart",
         "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "Ready For Departure",
-        "fa": "آماده پرواز"
+        "en": "DEPARTED (20:19)",
+        "fa": "پرواز کرد (۲۰:۱۹)"
       },
       "gate": "2",
       "check_in_text": "39, 40",
@@ -8367,6 +8403,32 @@
               {
                 "en": "Ready For Departure",
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T20:32:37+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T20:19:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "DEPARTED (20:19)",
+                "fa": "پرواز کرد (۲۰:۱۹)"
               }
             ]
           }
