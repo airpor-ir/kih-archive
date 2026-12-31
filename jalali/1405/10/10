@@ -4757,15 +4757,18 @@
       "flight_type": null,
       "scheduled": "2026-12-31T14:30:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T15:44:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
       "remark": {
         "en": "Ready to Depart",
         "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "Ready For Departure",
-        "fa": "آماده پرواز"
+        "en": "DEPARTED (15:44)",
+        "fa": "پرواز کرد (۱۵:۴۴)"
       },
       "gate": "11",
       "check_in_text": "44, 43",
@@ -4893,6 +4896,32 @@
               {
                 "en": "Ready For Departure",
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T15:52:48+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T15:44:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "DEPARTED (15:44)",
+                "fa": "پرواز کرد (۱۵:۴۴)"
               }
             ]
           }
@@ -5635,12 +5664,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "درب خروج"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (42 , 41 , 43 ) | ID Control (5 , 6) | GATE (10)",
-        "fa": "پذیرش (۴۲ ، ۴۱ ، ۴۳) | تشخیص هویت (۵ ، ۶) | درب خروج (۱۰)"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "10",
       "check_in_text": "42, 41, 43",
@@ -5791,6 +5820,31 @@
               {
                 "en": "CHECK IN (42 , 41 , 43 ) | ID Control (5 , 6) | GATE (10)",
                 "fa": "پذیرش (۴۲ ، ۴۱ ، ۴۳) | تشخیص هویت (۵ ، ۶) | درب خروج (۱۰)"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T15:52:48+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (42 , 41 , 43 ) | ID Control (5 , 6) | GATE (10)",
+                "fa": "پذیرش (۴۲ ، ۴۱ ، ۴۳) | تشخیص هویت (۵ ، ۶) | درب خروج (۱۰)"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
               }
             ]
           }
