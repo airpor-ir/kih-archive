@@ -1421,13 +1421,13 @@
       "estimated": null,
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "belt": null,
       "board_registration": null,
@@ -1435,7 +1435,33 @@
       "first_seen": "2026-12-30T21:17:31+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T13:43:02+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        }
+      ]
     },
     "193460": {
       "flight_number": "LMB2008",
@@ -4321,11 +4347,11 @@
         "fa": "پذیرش"
       },
       "board_status": {
-        "en": "CHECK IN (6 , 5)",
-        "fa": "پذیرش (۶ ، ۵ )"
+        "en": "CHECK IN (6 , 5 , 7 )",
+        "fa": "پذیرش (۶ ، ۵ ، ۷ )"
       },
       "gate": "6",
-      "check_in_text": "6, 5",
+      "check_in_text": "6, 5, 7",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
@@ -4372,6 +4398,25 @@
             "check_in_text": [
               null,
               "6, 5"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T13:43:02+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": "CHECK IN (6 , 5)",
+                "fa": "پذیرش (۶ ، ۵ )"
+              },
+              {
+                "en": "CHECK IN (6 , 5 , 7 )",
+                "fa": "پذیرش (۶ ، ۵ ، ۷ )"
+              }
+            ],
+            "check_in_text": [
+              "6, 5",
+              "6, 5, 7"
             ]
           }
         }
