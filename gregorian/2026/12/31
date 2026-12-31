@@ -2372,7 +2372,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": "10",
+      "gate": "6",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -2387,6 +2387,15 @@
             "gate": [
               null,
               "10"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T10:12:31+03:30",
+          "changes": {
+            "gate": [
+              "10",
+              "6"
             ]
           }
         }
