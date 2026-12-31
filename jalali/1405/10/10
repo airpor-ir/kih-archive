@@ -2241,15 +2241,18 @@
       "flight_type": null,
       "scheduled": "2026-12-31T11:00:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2026-12-31T11:04:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
       "remark": {
         "en": "Ready to Depart",
         "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "Ready For Departure",
-        "fa": "آماده پرواز"
+        "en": "DEPARTED (11:04)",
+        "fa": "پرواز کرد (۱۱:۰۴)"
       },
       "gate": "2",
       "check_in_text": "14, 13",
@@ -2377,6 +2380,32 @@
               {
                 "en": "Ready For Departure",
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T11:12:33+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T11:04:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "DEPARTED (11:04)",
+                "fa": "پرواز کرد (۱۱:۰۴)"
               }
             ]
           }
