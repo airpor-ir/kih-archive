@@ -1370,12 +1370,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage",
-        "fa": "تحویل بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
       },
       "board_status": {
-        "en": "BAGGAGE CLOSED (12:11)",
-        "fa": "پایان تحویل بار (۱۲:۱۱)"
+        "en": "BAGGAGE CLOSED (12:42)",
+        "fa": "پایان تحویل بار (۱۲:۴۲)"
       },
       "belt": "1, 2",
       "board_registration": null,
@@ -1454,6 +1454,31 @@
             "belt": [
               null,
               "1, 2"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T12:43:33+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "BAGGAGE CLOSED (12:11)",
+                "fa": "پایان تحویل بار (۱۲:۱۱)"
+              },
+              {
+                "en": "BAGGAGE CLOSED (12:42)",
+                "fa": "پایان تحویل بار (۱۲:۴۲)"
+              }
             ]
           }
         }
@@ -1586,12 +1611,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage",
-        "fa": "تحویل بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
       },
       "board_status": {
-        "en": "Baggage (5)",
-        "fa": "تحویل بار (۵)"
+        "en": "BAGGAGE CLOSED (12:36)",
+        "fa": "پایان تحویل بار (۱۲:۳۶)"
       },
       "belt": "5",
       "board_registration": null,
@@ -1670,6 +1695,31 @@
             "belt": [
               null,
               "5"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T12:43:33+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Baggage (5)",
+                "fa": "تحویل بار (۵)"
+              },
+              {
+                "en": "BAGGAGE CLOSED (12:36)",
+                "fa": "پایان تحویل بار (۱۲:۳۶)"
+              }
             ]
           }
         }
@@ -5504,12 +5554,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (39 , 40 ) | ID Control (5 , 6)",
-        "fa": "پذیرش (۳۹ ، ۴۰ ) | تشخیص هویت (۵ ، ۶)"
+        "en": "CHECK IN (39 , 40 ) | ID Control (5 , 6) | GATE (9)",
+        "fa": "پذیرش (۳۹ ، ۴۰ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۹)"
       },
       "gate": "9",
       "check_in_text": "39, 40",
@@ -5588,6 +5638,31 @@
             "id_control": [
               null,
               "5, 6"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T12:43:33+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (39 , 40 ) | ID Control (5 , 6)",
+                "fa": "پذیرش (۳۹ ، ۴۰ ) | تشخیص هویت (۵ ، ۶)"
+              },
+              {
+                "en": "CHECK IN (39 , 40 ) | ID Control (5 , 6) | GATE (9)",
+                "fa": "پذیرش (۳۹ ، ۴۰ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۹)"
+              }
             ]
           }
         }
@@ -5714,12 +5789,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (9 , 10 , 11 ) | ID Control (3 , 4)",
-        "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ) | تشخیص هویت (۳ ، ۴)"
+        "en": "CHECK IN (9 , 10 , 11 ) | ID Control (3 , 4) | GATE (4 )",
+        "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۴)"
       },
       "gate": "4",
       "check_in_text": "9, 10, 11",
@@ -5798,6 +5873,31 @@
             "id_control": [
               null,
               "3, 4"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T12:43:33+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (9 , 10 , 11 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "CHECK IN (9 , 10 , 11 ) | ID Control (3 , 4) | GATE (4 )",
+                "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۴)"
+              }
             ]
           }
         }
@@ -6011,12 +6111,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (5 , 6 ) | ID Control (3 , 4)",
-        "fa": "پذیرش ( ۵ ، ۶ ) | تشخیص هویت (۳ ، ۴)"
+        "en": "CHECK IN (5 , 6 ) | ID Control (3 , 4) | GATE (6 )",
+        "fa": "پذیرش ( ۵ ، ۶ ) | تشخیص هویت (۳ ، ۴) | درب خروج ( ۶ )"
       },
       "gate": "6",
       "check_in_text": "5, 6",
@@ -6097,6 +6197,31 @@
               "3, 4"
             ]
           }
+        },
+        {
+          "at": "2027-01-01T12:43:33+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (5 , 6 ) | ID Control (3 , 4)",
+                "fa": "پذیرش ( ۵ ، ۶ ) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "CHECK IN (5 , 6 ) | ID Control (3 , 4) | GATE (6 )",
+                "fa": "پذیرش ( ۵ ، ۶ ) | تشخیص هویت (۳ ، ۴) | درب خروج ( ۶ )"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6116,8 +6241,8 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش"
+        "en": "Check-in Closed",
+        "fa": "پایان پذیرش مسافر"
       },
       "board_status": {
         "en": "CHECK IN (7 , 9)",
@@ -6162,6 +6287,21 @@
             "check_in_text": [
               null,
               "7, 9"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T12:43:33+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              },
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              }
             ]
           }
         }
