@@ -6008,12 +6008,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage",
-        "fa": "تحویل بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
       },
       "board_status": {
-        "en": "BAGGAGE CLOSED (21:04)",
-        "fa": "پایان تحویل بار (۲۱:۰۴)"
+        "en": "BAGGAGE CLOSED (21:35)",
+        "fa": "پایان تحویل بار (۲۱:۳۵)"
       },
       "belt": "4, 5, 1",
       "board_registration": null,
@@ -6111,6 +6111,31 @@
             "belt": [
               "4, 5",
               "4, 5, 1"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T21:43:50+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "BAGGAGE CLOSED (21:04)",
+                "fa": "پایان تحویل بار (۲۱:۰۴)"
+              },
+              {
+                "en": "BAGGAGE CLOSED (21:35)",
+                "fa": "پایان تحویل بار (۲۱:۳۵)"
+              }
             ]
           }
         }
@@ -6225,12 +6250,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage",
-        "fa": "تحویل بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
       },
       "board_status": {
-        "en": "Baggage (7)",
-        "fa": "تحویل بار (۷)"
+        "en": "BAGGAGE CLOSED (21:42)",
+        "fa": "پایان تحویل بار (۲۱:۴۲)"
       },
       "belt": "7",
       "board_registration": null,
@@ -6309,6 +6334,31 @@
             "belt": [
               null,
               "7"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T21:43:50+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Baggage (7)",
+                "fa": "تحویل بار (۷)"
+              },
+              {
+                "en": "BAGGAGE CLOSED (21:42)",
+                "fa": "پایان تحویل بار (۲۱:۴۲)"
+              }
             ]
           }
         }
@@ -15540,12 +15590,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (10 , 9 , 8 ) | ID Control (3 , 4)",
-        "fa": "پذیرش (۱۰ ، ۹ ، ۸ ) | تشخیص هویت (۳ ، ۴)"
+        "en": "CHECK IN (10 , 9 , 8 ) | ID Control (3 , 4) | GATE (5 )",
+        "fa": "پذیرش (۱۰ ، ۹ ، ۸ ) | تشخیص هویت (۳ ، ۴) | درب خروج ( ۵ )"
       },
       "gate": "5",
       "check_in_text": "10, 9, 8",
@@ -15624,6 +15674,31 @@
             "id_control": [
               null,
               "3, 4"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T21:43:50+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (10 , 9 , 8 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۱۰ ، ۹ ، ۸ ) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "CHECK IN (10 , 9 , 8 ) | ID Control (3 , 4) | GATE (5 )",
+                "fa": "پذیرش (۱۰ ، ۹ ، ۸ ) | تشخیص هویت (۳ ، ۴) | درب خروج ( ۵ )"
+              }
             ]
           }
         }
