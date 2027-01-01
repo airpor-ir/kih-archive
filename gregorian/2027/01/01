@@ -1513,13 +1513,16 @@
         "en": "Delayed",
         "fa": "تاخیر دارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش"
+      },
       "board_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "CHECK IN (25 , 26) | Delayed",
+        "fa": "پذیرش (۲۵ ، ۲۶ ) | تاخیر دارد"
       },
       "gate": "1",
-      "check_in_text": null,
+      "check_in_text": "25, 26",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
@@ -1558,6 +1561,32 @@
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
               }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T08:03:51+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "CHECK IN (25 , 26) | Delayed",
+                "fa": "پذیرش (۲۵ ، ۲۶ ) | تاخیر دارد"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "25, 26"
             ]
           }
         }
