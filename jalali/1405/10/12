@@ -1056,7 +1056,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "12",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1064,7 +1064,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "12"
+            ]
+          }
+        }
+      ]
     },
     "193458": {
       "flight_number": "SHI4313",
@@ -1089,7 +1099,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "4",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1097,7 +1107,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "4"
+            ]
+          }
+        }
+      ]
     },
     "193475": {
       "flight_number": "IZG4031",
@@ -1122,7 +1142,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "8",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1130,7 +1150,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "8"
+            ]
+          }
+        }
+      ]
     },
     "193536": {
       "flight_number": "TBZ5653",
@@ -1155,7 +1185,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "9",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1163,7 +1193,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "9"
+            ]
+          }
+        }
+      ]
     },
     "193459": {
       "flight_number": "SHI4334",
@@ -1188,7 +1228,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "5",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1196,7 +1236,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "5"
+            ]
+          }
+        }
+      ]
     },
     "193469": {
       "flight_number": "RAI7566",
@@ -1254,7 +1304,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "10",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1262,7 +1312,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "10"
+            ]
+          }
+        }
+      ]
     },
     "193562": {
       "flight_number": "LMB2009",
@@ -1287,7 +1347,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "11",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1295,7 +1355,17 @@
       "first_seen": "2027-01-01T13:43:32+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "11"
+            ]
+          }
+        }
+      ]
     },
     "193540": {
       "flight_number": "AXV7723",
@@ -1320,7 +1390,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "6",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1328,7 +1398,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "6"
+            ]
+          }
+        }
+      ]
     },
     "193524": {
       "flight_number": "IRA3377",
@@ -1353,7 +1433,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "2",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1361,7 +1441,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "2"
+            ]
+          }
+        }
+      ]
     },
     "193179": {
       "flight_number": "MEH4203",
@@ -1386,7 +1476,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "8",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1394,7 +1484,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "8"
+            ]
+          }
+        }
+      ]
     },
     "193612": {
       "flight_number": "IRA3481",
@@ -1419,7 +1519,7 @@
         "en": "position",
         "fa": "position"
       },
-      "gate": null,
+      "gate": "1",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1427,7 +1527,17 @@
       "first_seen": "2027-01-01T19:13:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "1"
+            ]
+          }
+        }
+      ]
     },
     "193236": {
       "flight_number": "PRS4423",
@@ -1452,7 +1562,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "2",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1460,7 +1570,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "2"
+            ]
+          }
+        }
+      ]
     },
     "193538": {
       "flight_number": "TBZ5660",
@@ -1485,7 +1605,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "5",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1493,7 +1613,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "5"
+            ]
+          }
+        }
+      ]
     },
     "193473": {
       "flight_number": "RAI7559",
@@ -1518,7 +1648,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "1",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1533,6 +1663,15 @@
             "scheduled": [
               "2027-01-02T18:25:00",
               "2027-01-02T19:10:00"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "1"
             ]
           }
         }
@@ -1561,7 +1700,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "4",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1569,7 +1708,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "4"
+            ]
+          }
+        }
+      ]
     },
     "193516": {
       "flight_number": "FPI7407",
@@ -1594,7 +1743,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "10",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1602,7 +1751,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "10"
+            ]
+          }
+        }
+      ]
     },
     "193436": {
       "flight_number": "TKN3111",
@@ -1627,7 +1786,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "9",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -1635,7 +1794,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:33:50+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "9"
+            ]
+          }
+        }
+      ]
     }
   }
 }
