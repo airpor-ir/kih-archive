@@ -4239,16 +4239,16 @@
       },
       "flight_type": null,
       "scheduled": "2027-01-01T18:00:00",
-      "estimated": null,
+      "estimated": "2027-01-01T18:10:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "ARRIVAL AT (18:10)",
+        "fa": "اعلام ورود (۱۸:۱۰)"
       },
       "belt": null,
       "board_registration": null,
@@ -4256,7 +4256,41 @@
       "first_seen": "2026-12-31T13:43:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T17:13:49+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T18:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "ARRIVAL AT (18:10)",
+                "fa": "اعلام ورود (۱۸:۱۰)"
+              }
+            ]
+          }
+        }
+      ]
     },
     "193505": {
       "flight_number": "KIS7061",
@@ -10439,15 +10473,18 @@
       "flight_type": null,
       "scheduled": "2027-01-01T16:30:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2027-01-01T17:10:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
       "remark": {
         "en": "Ready to Depart",
         "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "Ready For Departure",
-        "fa": "آماده پرواز"
+        "en": "DEPARTED (17:10)",
+        "fa": "پرواز کرد (۱۷:۱۰)"
       },
       "gate": "10",
       "check_in_text": "31, 32, 30",
@@ -10604,6 +10641,32 @@
               {
                 "en": "Ready For Departure",
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T17:13:49+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T17:10:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "DEPARTED (17:10)",
+                "fa": "پرواز کرد (۱۷:۱۰)"
               }
             ]
           }
@@ -11157,17 +11220,17 @@
       "scheduled": "2027-01-01T18:45:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "CHECK IN (3 , 4 )",
+        "fa": "پذیرش (۳ ، ۴ )"
       },
       "gate": "2",
-      "check_in_text": null,
+      "check_in_text": "3, 4",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
@@ -11181,6 +11244,39 @@
             "gate": [
               null,
               "2"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T17:13:49+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "CHECK IN (3 , 4 )",
+                "fa": "پذیرش (۳ ، ۴ )"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "3, 4"
             ]
           }
         }
