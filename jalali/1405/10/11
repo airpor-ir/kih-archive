@@ -2028,16 +2028,16 @@
       },
       "flight_type": null,
       "scheduled": "2027-01-01T12:15:00",
-      "estimated": null,
+      "estimated": "2027-01-01T19:10:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
-        "en": "Delayed",
-        "fa": "تاخیر دارد"
+        "en": "ARRIVAL AT (19:10)",
+        "fa": "اعلام ورود (۱۹:۱۰)"
       },
       "belt": null,
       "board_registration": null,
@@ -2067,6 +2067,39 @@
               {
                 "en": "Delayed",
                 "fa": "تاخیر دارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T18:33:49+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T19:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              },
+              {
+                "en": "ARRIVAL AT (19:10)",
+                "fa": "اعلام ورود (۱۹:۱۰)"
               }
             ]
           }
