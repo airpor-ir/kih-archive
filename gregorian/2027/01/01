@@ -1969,16 +1969,16 @@
         "fa": "اعلام تاخیر"
       },
       "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+        "en": "ID Control",
+        "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (25 , 26) | Delayed Until (10:30)",
-        "fa": "پذیرش (۲۵ ، ۲۶ ) | اعلام تاخیر (۱۰:۳۰)"
+        "en": "CHECK IN (25 , 26) | ID Control (5 , 6) | Delayed Until (10:30)",
+        "fa": "پذیرش (۲۵ ، ۲۶ ) | تشخیص هویت (۵ ، ۶) | اعلام تاخیر (۱۰:۳۰)"
       },
       "gate": "1",
       "check_in_text": "25, 26",
-      "id_control": null,
+      "id_control": "5, 6",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T13:43:02+03:30",
@@ -2086,6 +2086,35 @@
                 "en": "Check-in Closed",
                 "fa": "پایان پذیرش مسافر"
               }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T09:53:41+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (25 , 26) | Delayed Until (10:30)",
+                "fa": "پذیرش (۲۵ ، ۲۶ ) | اعلام تاخیر (۱۰:۳۰)"
+              },
+              {
+                "en": "CHECK IN (25 , 26) | ID Control (5 , 6) | Delayed Until (10:30)",
+                "fa": "پذیرش (۲۵ ، ۲۶ ) | تشخیص هویت (۵ ، ۶) | اعلام تاخیر (۱۰:۳۰)"
+              }
+            ],
+            "id_control": [
+              null,
+              "5, 6"
             ]
           }
         }
@@ -2941,16 +2970,16 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش"
+        "en": "ID Control",
+        "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (2 , 3 )",
-        "fa": "پذیرش (۲ ، ۳ )"
+        "en": "CHECK IN (2 , 3 ) | ID Control (3 , 4)",
+        "fa": "پذیرش (۲ ، ۳ ) | تشخیص هویت (۳ ، ۴)"
       },
       "gate": "2",
       "check_in_text": "2, 3",
-      "id_control": null,
+      "id_control": "3, 4",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T13:43:02+03:30",
@@ -2998,6 +3027,35 @@
               "2, 3"
             ]
           }
+        },
+        {
+          "at": "2027-01-01T09:53:41+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              },
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (2 , 3 )",
+                "fa": "پذیرش (۲ ، ۳ )"
+              },
+              {
+                "en": "CHECK IN (2 , 3 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۲ ، ۳ ) | تشخیص هویت (۳ ، ۴)"
+              }
+            ],
+            "id_control": [
+              null,
+              "3, 4"
+            ]
+          }
         }
       ]
     },
@@ -3017,16 +3075,16 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش"
+        "en": "ID Control",
+        "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (5 , 6 )",
-        "fa": "پذیرش ( ۵ ، ۶ )"
+        "en": "CHECK IN (5 , 6 ) | ID Control (3 , 4)",
+        "fa": "پذیرش ( ۵ ، ۶ ) | تشخیص هویت (۳ ، ۴)"
       },
       "gate": "5",
       "check_in_text": "5, 6",
-      "id_control": null,
+      "id_control": "3, 4",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T13:43:02+03:30",
@@ -3074,6 +3132,35 @@
               "5, 6"
             ]
           }
+        },
+        {
+          "at": "2027-01-01T09:53:41+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              },
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (5 , 6 )",
+                "fa": "پذیرش ( ۵ ، ۶ )"
+              },
+              {
+                "en": "CHECK IN (5 , 6 ) | ID Control (3 , 4)",
+                "fa": "پذیرش ( ۵ ، ۶ ) | تشخیص هویت (۳ ، ۴)"
+              }
+            ],
+            "id_control": [
+              null,
+              "3, 4"
+            ]
+          }
         }
       ]
     },
@@ -3091,17 +3178,17 @@
       "scheduled": "2027-01-01T11:15:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "CHECK IN (28)",
+        "fa": "پذیرش (۲۸ )"
       },
       "gate": "2",
-      "check_in_text": null,
+      "check_in_text": "28",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
@@ -3115,6 +3202,39 @@
             "gate": [
               null,
               "2"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T09:53:41+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "CHECK IN (28)",
+                "fa": "پذیرش (۲۸ )"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "28"
             ]
           }
         }
