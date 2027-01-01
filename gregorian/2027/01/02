@@ -789,7 +789,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "4",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -797,7 +797,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:23:29+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "4"
+            ]
+          }
+        }
+      ]
     },
     "193432": {
       "flight_number": "TKN3134",
@@ -822,7 +832,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "5",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -830,7 +840,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:23:29+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "5"
+            ]
+          }
+        }
+      ]
     },
     "193177": {
       "flight_number": "MEH4155",
@@ -855,7 +875,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "6",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -863,7 +883,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:23:29+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "6"
+            ]
+          }
+        }
+      ]
     },
     "193531": {
       "flight_number": "KIS7060",
@@ -888,7 +918,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "2",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -896,7 +926,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:23:29+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "2"
+            ]
+          }
+        }
+      ]
     },
     "193471": {
       "flight_number": "RAI7531",
@@ -921,7 +961,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "13",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -936,6 +976,15 @@
             "scheduled": [
               "2027-01-02T11:05:00",
               "2027-01-02T11:25:00"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-02T02:23:29+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "13"
             ]
           }
         }
@@ -964,7 +1013,7 @@
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "gate": null,
+      "gate": "1",
       "check_in_text": null,
       "id_control": null,
       "board_registration": null,
@@ -972,7 +1021,17 @@
       "first_seen": "2027-01-01T19:13:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-02T02:23:29+03:30",
+          "changes": {
+            "gate": [
+              null,
+              "1"
+            ]
+          }
+        }
+      ]
     },
     "193522": {
       "flight_number": "IRA3360",
