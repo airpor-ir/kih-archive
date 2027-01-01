@@ -5002,12 +5002,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "درب خروج"
+        "en": "Gate Closed",
+        "fa": "درب خروج بسته شد"
       },
       "board_status": {
-        "en": "CHECK IN (31 , 32 , 30 ) | ID Control (5 , 6) | GATE (11)",
-        "fa": "پذیرش (۳۱ ، ۳۲ ، ۳۰ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۱۱)"
+        "en": "GATE CLOSED",
+        "fa": "درب خروج بسته شد"
       },
       "gate": "11",
       "check_in_text": "31, 32, 30",
@@ -5114,6 +5114,31 @@
               {
                 "en": "CHECK IN (31 , 32 , 30 ) | ID Control (5 , 6) | GATE (11)",
                 "fa": "پذیرش (۳۱ ، ۳۲ ، ۳۰ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۱۱)"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T12:03:33+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              },
+              {
+                "en": "Gate Closed",
+                "fa": "درب خروج بسته شد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (31 , 32 , 30 ) | ID Control (5 , 6) | GATE (11)",
+                "fa": "پذیرش (۳۱ ، ۳۲ ، ۳۰ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۱۱)"
+              },
+              {
+                "en": "GATE CLOSED",
+                "fa": "درب خروج بسته شد"
               }
             ]
           }
@@ -5523,11 +5548,11 @@
         "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (43 , 44 ) | ID Control (3 , 4)",
-        "fa": "پذیرش (۴۳ ، ۴۴ ) | تشخیص هویت (۳ ، ۴)"
+        "en": "CHECK IN (43 , 44 , 45 ) | ID Control (3 , 4)",
+        "fa": "پذیرش (۴۳ ، ۴۴ ، ۴۵ ) | تشخیص هویت (۳ ، ۴)"
       },
       "gate": "8",
-      "check_in_text": "43, 44",
+      "check_in_text": "43, 44, 45",
       "id_control": "3, 4",
       "board_registration": null,
       "board_aircraft": null,
@@ -5603,6 +5628,25 @@
             "id_control": [
               null,
               "3, 4"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T12:03:33+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": "CHECK IN (43 , 44 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۴۳ ، ۴۴ ) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "CHECK IN (43 , 44 , 45 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۴۳ ، ۴۴ ، ۴۵ ) | تشخیص هویت (۳ ، ۴)"
+              }
+            ],
+            "check_in_text": [
+              "43, 44",
+              "43, 44, 45"
             ]
           }
         }
