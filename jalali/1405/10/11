@@ -2408,12 +2408,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "درب خروج"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (29 , 30 ) | ID Control (5 , 6) | GATE (4 )",
-        "fa": "پذیرش (۲۹ ، ۳۰ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۴)"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "4",
       "check_in_text": "29, 30",
@@ -2519,6 +2519,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-01T10:23:30+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (29 , 30 ) | ID Control (5 , 6) | GATE (4 )",
+                "fa": "پذیرش (۲۹ ، ۳۰ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۴)"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2535,15 +2560,18 @@
       "flight_type": null,
       "scheduled": "2027-01-01T10:00:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2027-01-01T10:20:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
       "remark": {
         "en": "Ready to Depart",
         "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "Ready For Departure",
-        "fa": "آماده پرواز"
+        "en": "DEPARTED (10:20)",
+        "fa": "پرواز کرد (۱۰:۲۰)"
       },
       "gate": "2",
       "check_in_text": "9, 10",
@@ -2671,6 +2699,32 @@
               {
                 "en": "Ready For Departure",
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T10:23:30+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T10:20:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "DEPARTED (10:20)",
+                "fa": "پرواز کرد (۱۰:۲۰)"
               }
             ]
           }
