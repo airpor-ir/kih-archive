@@ -2085,16 +2085,16 @@
       },
       "flight_type": null,
       "scheduled": "2027-01-01T13:15:00",
-      "estimated": null,
+      "estimated": "2027-01-01T13:40:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "ARRIVAL AT (13:40)",
+        "fa": "اعلام ورود (۱۳:۴۰)"
       },
       "belt": null,
       "board_registration": null,
@@ -2102,7 +2102,41 @@
       "first_seen": "2026-12-31T13:43:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T13:03:52+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T13:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "ARRIVAL AT (13:40)",
+                "fa": "اعلام ورود (۱۳:۴۰)"
+              }
+            ]
+          }
+        }
+      ]
     },
     "193499": {
       "flight_number": "KIS7005",
@@ -5793,12 +5827,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "درب خروج"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (47 , 48) | ID Control (3 , 4) | GATE (2)",
-        "fa": "پذیرش (۴۷ ، ۴۸) | تشخیص هویت (۳ ، ۴) | درب خروج (۲)"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "2",
       "check_in_text": "47, 48",
@@ -5904,6 +5938,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-01T13:03:52+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (47 , 48) | ID Control (3 , 4) | GATE (2)",
+                "fa": "پذیرش (۴۷ ، ۴۸) | تشخیص هویت (۳ ، ۴) | درب خروج (۲)"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -5923,12 +5982,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "درب خروج"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (9 , 10 , 11 ) | ID Control (3 , 4) | GATE (4 )",
-        "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۴)"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "4",
       "check_in_text": "9, 10, 11",
@@ -6034,6 +6093,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-01T13:03:52+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (9 , 10 , 11 ) | ID Control (3 , 4) | GATE (4 )",
+                "fa": "پذیرش (۹ ، ۱۰ ، ۱۱ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۴)"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6121,12 +6205,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": null
       },
       "board_status": {
-        "en": "CHECK IN (43 , 44 , 45 ) | ID Control (3 , 4)",
-        "fa": "پذیرش (۴۳ ، ۴۴ ، ۴۵ ) | تشخیص هویت (۳ ، ۴)"
+        "en": "CHECK IN (43 , 44 , 45 ) | ID Control (3 , 4) | GATE (8)",
+        "fa": "پذیرش (۴۳ ، ۴۴ ، ۴۵ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۸ )"
       },
       "gate": "8",
       "check_in_text": "43, 44, 45",
@@ -6226,6 +6310,31 @@
               "43, 44, 45"
             ]
           }
+        },
+        {
+          "at": "2027-01-01T13:03:52+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": null
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (43 , 44 , 45 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۴۳ ، ۴۴ ، ۴۵ ) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "CHECK IN (43 , 44 , 45 ) | ID Control (3 , 4) | GATE (8)",
+                "fa": "پذیرش (۴۳ ، ۴۴ ، ۴۵ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۸ )"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6245,12 +6354,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "درب خروج"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (5 , 6 ) | ID Control (3 , 4) | GATE (6 )",
-        "fa": "پذیرش ( ۵ ، ۶ ) | تشخیص هویت (۳ ، ۴) | درب خروج ( ۶ )"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "6",
       "check_in_text": "5, 6",
@@ -6356,6 +6465,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-01T13:03:52+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (5 , 6 ) | ID Control (3 , 4) | GATE (6 )",
+                "fa": "پذیرش ( ۵ ، ۶ ) | تشخیص هویت (۳ ، ۴) | درب خروج ( ۶ )"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -6455,17 +6589,17 @@
       "scheduled": "2027-01-01T14:30:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "CHECK IN (13 , 14 )",
+        "fa": "پذیرش (۱۳ ، ۱۴ )"
       },
       "gate": "2",
-      "check_in_text": null,
+      "check_in_text": "13, 14",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
@@ -6479,6 +6613,39 @@
             "gate": [
               null,
               "2"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T13:03:52+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "CHECK IN (13 , 14 )",
+                "fa": "پذیرش (۱۳ ، ۱۴ )"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "13, 14"
             ]
           }
         }
@@ -6498,17 +6665,17 @@
       "scheduled": "2027-01-01T14:35:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "CHECK IN (3 , 4 )",
+        "fa": "پذیرش (۳ ، ۴ )"
       },
       "gate": "5",
-      "check_in_text": null,
+      "check_in_text": "3, 4",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
@@ -6522,6 +6689,39 @@
             "gate": [
               null,
               "5"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T13:03:52+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "CHECK IN (3 , 4 )",
+                "fa": "پذیرش (۳ ، ۴ )"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "3, 4"
             ]
           }
         }
