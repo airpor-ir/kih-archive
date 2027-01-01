@@ -2945,12 +2945,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage",
-        "fa": "تحویل بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان تحویل بار"
       },
       "board_status": {
-        "en": "Baggage (5)",
-        "fa": "تحویل بار (۵)"
+        "en": "BAGGAGE CLOSED (15:19)",
+        "fa": "پایان تحویل بار (۱۵:۱۹)"
       },
       "belt": "5",
       "board_registration": null,
@@ -3038,6 +3038,31 @@
             "belt": [
               null,
               "5"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T15:22:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Baggage (5)",
+                "fa": "تحویل بار (۵)"
+              },
+              {
+                "en": "BAGGAGE CLOSED (15:19)",
+                "fa": "پایان تحویل بار (۱۵:۱۹)"
+              }
             ]
           }
         }
@@ -8489,12 +8514,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (37 , 38) | ID Control (3 , 4)",
-        "fa": "پذیرش (۳۷ ، ۳۸) | تشخیص هویت (۳ ، ۴)"
+        "en": "CHECK IN (37 , 38) | ID Control (3 , 4) | GATE (1)",
+        "fa": "پذیرش (۳۷ ، ۳۸) | تشخیص هویت (۳ ، ۴) | درب خروج (۱)"
       },
       "gate": "1",
       "check_in_text": "37, 38",
@@ -8575,6 +8600,31 @@
               "3, 4"
             ]
           }
+        },
+        {
+          "at": "2027-01-01T15:22:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (37 , 38) | ID Control (3 , 4)",
+                "fa": "پذیرش (۳۷ ، ۳۸) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "CHECK IN (37 , 38) | ID Control (3 , 4) | GATE (1)",
+                "fa": "پذیرش (۳۷ ، ۳۸) | تشخیص هویت (۳ ، ۴) | درب خروج (۱)"
+              }
+            ]
+          }
         }
       ]
     },
@@ -8590,16 +8640,19 @@
       },
       "flight_type": null,
       "scheduled": "2027-01-01T15:30:00",
-      "estimated": null,
+      "estimated": "2027-01-01T16:00:00",
       "actual": null,
-      "dispatch_status": null,
+      "dispatch_status": {
+        "en": "Delayed",
+        "fa": "اعلام تاخیر"
+      },
       "remark": {
         "en": "ID Control",
         "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (13 , 14 , 15) | ID Control (1 , 2)",
-        "fa": "پذیرش (۱۳ ، ۱۴ ، ۱۵) | تشخیص هویت (۱ ، ۲)"
+        "en": "CHECK IN (13 , 14 , 15) | ID Control (1 , 2) | Delayed Until (16:00)",
+        "fa": "پذیرش (۱۳ ، ۱۴ ، ۱۵) | تشخیص هویت (۱ ، ۲) | اعلام تاخیر (۱۶:۰۰)"
       },
       "gate": "6",
       "check_in_text": "13, 14, 15",
@@ -8678,6 +8731,32 @@
             "id_control": [
               null,
               "1, 2"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T15:22:02+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T16:00:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Delayed",
+                "fa": "اعلام تاخیر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (13 , 14 , 15) | ID Control (1 , 2)",
+                "fa": "پذیرش (۱۳ ، ۱۴ ، ۱۵) | تشخیص هویت (۱ ، ۲)"
+              },
+              {
+                "en": "CHECK IN (13 , 14 , 15) | ID Control (1 , 2) | Delayed Until (16:00)",
+                "fa": "پذیرش (۱۳ ، ۱۴ ، ۱۵) | تشخیص هویت (۱ ، ۲) | اعلام تاخیر (۱۶:۰۰)"
+              }
             ]
           }
         }
@@ -8804,12 +8883,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (41 , 42 ) | ID Control (3 , 4)",
-        "fa": "پذیرش (۴۱ ، ۴۲ ) | تشخیص هویت (۳ ، ۴)"
+        "en": "CHECK IN (41 , 42 ) | ID Control (3 , 4) | GATE (7)",
+        "fa": "پذیرش (۴۱ ، ۴۲ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۷ )"
       },
       "gate": "7",
       "check_in_text": "41, 42",
@@ -8897,6 +8976,31 @@
             "id_control": [
               null,
               "3, 4"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T15:22:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (41 , 42 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۴۱ ، ۴۲ ) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "CHECK IN (41 , 42 ) | ID Control (3 , 4) | GATE (7)",
+                "fa": "پذیرش (۴۱ ، ۴۲ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۷ )"
+              }
             ]
           }
         }
@@ -9033,11 +9137,11 @@
       "dispatch_status": null,
       "remark": {
         "en": "Check-in Now",
-        "fa": "پذیرش"
+        "fa": null
       },
       "board_status": {
         "en": "CHECK IN (4 , 5 , 6 )",
-        "fa": "پذیرش ( ۴ ، ۵ ، ۶ )"
+        "fa": "پذیرش ( ۴ ، ۵ ، ۶ ) | تشخیص هویت (۳ ، ۴)"
       },
       "gate": "5",
       "check_in_text": "4, 5, 6",
@@ -9089,6 +9193,31 @@
               "4, 5, 6"
             ]
           }
+        },
+        {
+          "at": "2027-01-01T15:22:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              },
+              {
+                "en": "Check-in Now",
+                "fa": null
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (4 , 5 , 6 )",
+                "fa": "پذیرش ( ۴ ، ۵ ، ۶ )"
+              },
+              {
+                "en": "CHECK IN (4 , 5 , 6 )",
+                "fa": "پذیرش ( ۴ ، ۵ ، ۶ ) | تشخیص هویت (۳ ، ۴)"
+              }
+            ]
+          }
         }
       ]
     },
@@ -9109,11 +9238,11 @@
       "dispatch_status": null,
       "remark": {
         "en": "Check-in Now",
-        "fa": "پذیرش"
+        "fa": null
       },
       "board_status": {
         "en": "CHECK IN (31 , 32 )",
-        "fa": "پذیرش (۳۱ ، ۳۲ )"
+        "fa": "پذیرش (۳۱ ، ۳۲ ) | تشخیص هویت (۵ ، ۶)"
       },
       "gate": "10",
       "check_in_text": "31, 32",
@@ -9163,6 +9292,31 @@
             "check_in_text": [
               null,
               "31, 32"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T15:22:02+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              },
+              {
+                "en": "Check-in Now",
+                "fa": null
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (31 , 32 )",
+                "fa": "پذیرش (۳۱ ، ۳۲ )"
+              },
+              {
+                "en": "CHECK IN (31 , 32 )",
+                "fa": "پذیرش (۳۱ ، ۳۲ ) | تشخیص هویت (۵ ، ۶)"
+              }
             ]
           }
         }
