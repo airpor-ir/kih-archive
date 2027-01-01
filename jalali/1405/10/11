@@ -2485,17 +2485,20 @@
       "flight_type": null,
       "scheduled": "2027-01-01T13:40:00",
       "estimated": "2027-01-01T14:27:00",
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2027-01-01T14:36:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Estimated Landing",
-        "fa": "اعلام ورود"
+        "en": "Baggage",
+        "fa": "تحویل بار"
       },
       "board_status": {
-        "en": "ARRIVAL AT (14:27)",
-        "fa": "اعلام ورود (۱۴:۲۷)"
+        "en": "Baggage (3)",
+        "fa": "تحویل بار (۳)"
       },
-      "belt": null,
+      "belt": "3",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T13:43:02+03:30",
@@ -2532,6 +2535,46 @@
                 "en": "ARRIVAL AT (14:27)",
                 "fa": "اعلام ورود (۱۴:۲۷)"
               }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T14:43:50+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T14:36:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "ARRIVAL AT (14:27)",
+                "fa": "اعلام ورود (۱۴:۲۷)"
+              },
+              {
+                "en": "Baggage (3)",
+                "fa": "تحویل بار (۳)"
+              }
+            ],
+            "belt": [
+              null,
+              "3"
             ]
           }
         }
@@ -7250,12 +7293,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "درب خروج"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (7 , 9) | GATE (3)",
-        "fa": "پذیرش (۷ ، ۹) | درب خروج (۳)"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": null,
       "check_in_text": "7, 9",
@@ -7338,6 +7381,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-01T14:43:50+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (7 , 9) | GATE (3)",
+                "fa": "پذیرش (۷ ، ۹) | درب خروج (۳)"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              }
+            ]
+          }
         }
       ]
     },
@@ -7354,15 +7422,18 @@
       "flight_type": null,
       "scheduled": "2027-01-01T14:30:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2027-01-01T14:37:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
       "remark": {
         "en": "Ready to Depart",
         "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "Ready For Departure",
-        "fa": "آماده پرواز"
+        "en": "DEPARTED (14:37)",
+        "fa": "پرواز کرد (۱۴:۳۷)"
       },
       "gate": "2",
       "check_in_text": "13, 14",
@@ -7490,6 +7561,32 @@
               {
                 "en": "Ready For Departure",
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T14:43:50+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T14:37:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "DEPARTED (14:37)",
+                "fa": "پرواز کرد (۱۴:۳۷)"
               }
             ]
           }
@@ -8165,16 +8262,16 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش"
+        "en": "ID Control",
+        "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (45 , 46 )",
-        "fa": "پذیرش (۴۵ ، ۴۶ )"
+        "en": "CHECK IN (45 , 46 ) | ID Control (3 , 4)",
+        "fa": "پذیرش (۴۵ ، ۴۶ ) | تشخیص هویت (۳ ، ۴)"
       },
       "gate": "4",
       "check_in_text": "45, 46",
-      "id_control": null,
+      "id_control": "3, 4",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T13:43:02+03:30",
@@ -8222,6 +8319,35 @@
               "45, 46"
             ]
           }
+        },
+        {
+          "at": "2027-01-01T14:43:50+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              },
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (45 , 46 )",
+                "fa": "پذیرش (۴۵ ، ۴۶ )"
+              },
+              {
+                "en": "CHECK IN (45 , 46 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۴۵ ، ۴۶ ) | تشخیص هویت (۳ ، ۴)"
+              }
+            ],
+            "id_control": [
+              null,
+              "3, 4"
+            ]
+          }
         }
       ]
     },
@@ -8241,16 +8367,16 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش"
+        "en": "ID Control",
+        "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (41 , 42 )",
-        "fa": "پذیرش (۴۱ ، ۴۲ )"
+        "en": "CHECK IN (41 , 42 ) | ID Control (3 , 4)",
+        "fa": "پذیرش (۴۱ ، ۴۲ ) | تشخیص هویت (۳ ، ۴)"
       },
       "gate": "7",
       "check_in_text": "41, 42",
-      "id_control": null,
+      "id_control": "3, 4",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T13:43:02+03:30",
@@ -8307,6 +8433,35 @@
               "41, 42"
             ]
           }
+        },
+        {
+          "at": "2027-01-01T14:43:50+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              },
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (41 , 42 )",
+                "fa": "پذیرش (۴۱ ، ۴۲ )"
+              },
+              {
+                "en": "CHECK IN (41 , 42 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۴۱ ، ۴۲ ) | تشخیص هویت (۳ ، ۴)"
+              }
+            ],
+            "id_control": [
+              null,
+              "3, 4"
+            ]
+          }
         }
       ]
     },
@@ -8326,16 +8481,16 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش"
+        "en": "ID Control",
+        "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (25 , 26)",
-        "fa": "پذیرش (۲۵ ، ۲۶ )"
+        "en": "CHECK IN (25 , 26) | ID Control (3 , 4)",
+        "fa": "پذیرش (۲۵ ، ۲۶ ) | تشخیص هویت (۳ ، ۴)"
       },
       "gate": "13",
       "check_in_text": "25, 26",
-      "id_control": null,
+      "id_control": "3, 4",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T13:43:02+03:30",
@@ -8390,6 +8545,35 @@
             "check_in_text": [
               null,
               "25, 26"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T14:43:50+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              },
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (25 , 26)",
+                "fa": "پذیرش (۲۵ ، ۲۶ )"
+              },
+              {
+                "en": "CHECK IN (25 , 26) | ID Control (3 , 4)",
+                "fa": "پذیرش (۲۵ ، ۲۶ ) | تشخیص هویت (۳ ، ۴)"
+              }
+            ],
+            "id_control": [
+              null,
+              "3, 4"
             ]
           }
         }
@@ -8655,16 +8839,16 @@
       },
       "flight_type": null,
       "scheduled": "2027-01-01T18:25:00",
-      "estimated": "2027-01-02T01:30:00",
+      "estimated": null,
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
-        "fa": "اعلام تاخیر"
+        "fa": "تاخیر دارد"
       },
       "remark": null,
       "board_status": {
-        "en": "Delayed Until (01:30)",
-        "fa": "اعلام تاخیر (۰۱:۳۰)"
+        "en": "Delayed",
+        "fa": "تاخیر دارد"
       },
       "gate": "1",
       "check_in_text": null,
@@ -8734,6 +8918,35 @@
               {
                 "en": "Delayed Until (01:30)",
                 "fa": "اعلام تاخیر (۰۱:۳۰)"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T14:43:50+03:30",
+          "changes": {
+            "estimated": [
+              "2027-01-02T01:30:00",
+              null
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "اعلام تاخیر"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Delayed Until (01:30)",
+                "fa": "اعلام تاخیر (۰۱:۳۰)"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیر دارد"
               }
             ]
           }
