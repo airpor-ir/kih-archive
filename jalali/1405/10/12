@@ -104,7 +104,7 @@
         "fa": "اصفهان"
       },
       "flight_type": null,
-      "scheduled": "2027-01-02T10:25:00",
+      "scheduled": "2027-01-02T10:45:00",
       "estimated": null,
       "actual": null,
       "dispatch_status": {
@@ -122,7 +122,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T20:03:34+03:30",
+          "changes": {
+            "scheduled": [
+              "2027-01-02T10:25:00",
+              "2027-01-02T10:45:00"
+            ]
+          }
+        }
+      ]
     },
     "193474": {
       "flight_number": "IZG4030",
@@ -600,7 +610,7 @@
         "fa": "اصفهان"
       },
       "flight_type": null,
-      "scheduled": "2027-01-02T17:45:00",
+      "scheduled": "2027-01-02T18:30:00",
       "estimated": null,
       "actual": null,
       "dispatch_status": {
@@ -618,7 +628,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T20:03:34+03:30",
+          "changes": {
+            "scheduled": [
+              "2027-01-02T17:45:00",
+              "2027-01-02T18:30:00"
+            ]
+          }
+        }
+      ]
     },
     "193532": {
       "flight_number": "KIS7061",
@@ -889,7 +909,7 @@
         "fa": "اصفهان"
       },
       "flight_type": null,
-      "scheduled": "2027-01-02T11:05:00",
+      "scheduled": "2027-01-02T11:25:00",
       "estimated": null,
       "actual": null,
       "dispatch_status": {
@@ -909,7 +929,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T20:03:34+03:30",
+          "changes": {
+            "scheduled": [
+              "2027-01-02T11:05:00",
+              "2027-01-02T11:25:00"
+            ]
+          }
+        }
+      ]
     },
     "193608": {
       "flight_number": "IRA3349",
@@ -1417,7 +1447,7 @@
         "fa": "شیراز"
       },
       "flight_type": null,
-      "scheduled": "2027-01-02T18:25:00",
+      "scheduled": "2027-01-02T19:10:00",
       "estimated": null,
       "actual": null,
       "dispatch_status": {
@@ -1437,7 +1467,17 @@
       "first_seen": "2027-01-01T12:53:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T20:03:34+03:30",
+          "changes": {
+            "scheduled": [
+              "2027-01-02T18:25:00",
+              "2027-01-02T19:10:00"
+            ]
+          }
+        }
+      ]
     },
     "193380": {
       "flight_number": "ATS6113",
