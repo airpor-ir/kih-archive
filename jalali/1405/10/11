@@ -15204,12 +15204,12 @@
         "fa": "اعلام تاخیر"
       },
       "remark": {
-        "en": "Boarding",
-        "fa": "درب خروج"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (46 , 45 ) | ID Control (5 , 6) | GATE (4 ) | Delayed Until (21:20)",
-        "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۴) | اعلام تاخیر (۲۱:۲۰)"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "4",
       "check_in_text": "46, 45",
@@ -15319,6 +15319,31 @@
               {
                 "en": "CHECK IN (46 , 45 ) | ID Control (5 , 6) | GATE (4 ) | Delayed Until (21:20)",
                 "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۴) | اعلام تاخیر (۲۱:۲۰)"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T21:33:32+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (46 , 45 ) | ID Control (5 , 6) | GATE (4 ) | Delayed Until (21:20)",
+                "fa": "پذیرش (۴۶ ، ۴۵ ) | تشخیص هویت (۵ ، ۶) | درب خروج (۴) | اعلام تاخیر (۲۱:۲۰)"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
               }
             ]
           }
