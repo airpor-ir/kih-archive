@@ -15738,15 +15738,18 @@
       "flight_type": null,
       "scheduled": "2027-01-01T21:55:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2027-01-01T22:12:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
       "remark": {
         "en": "Ready to Depart",
         "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "Ready For Departure",
-        "fa": "آماده پرواز"
+        "en": "DEPARTED (22:12)",
+        "fa": "پرواز کرد (۲۲:۱۲)"
       },
       "gate": "5",
       "check_in_text": "10, 9, 8",
@@ -15874,6 +15877,32 @@
               {
                 "en": "Ready For Departure",
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T22:41:58+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T22:12:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "DEPARTED (22:12)",
+                "fa": "پرواز کرد (۲۲:۱۲)"
               }
             ]
           }
