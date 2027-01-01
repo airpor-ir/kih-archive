@@ -1364,17 +1364,20 @@
       "flight_type": null,
       "scheduled": "2027-01-01T11:40:00",
       "estimated": "2027-01-01T12:00:00",
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2027-01-01T12:07:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Estimated Landing",
-        "fa": "اعلام ورود"
+        "en": "Baggage",
+        "fa": "تحویل بار"
       },
       "board_status": {
-        "en": "ARRIVAL AT (12:00)",
-        "fa": "اعلام ورود (۱۲:۰۰)"
+        "en": "BAGGAGE CLOSED (12:11)",
+        "fa": "پایان تحویل بار (۱۲:۱۱)"
       },
-      "belt": null,
+      "belt": "1, 2",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T13:43:02+03:30",
@@ -1411,6 +1414,46 @@
                 "en": "ARRIVAL AT (12:00)",
                 "fa": "اعلام ورود (۱۲:۰۰)"
               }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T12:14:04+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T12:07:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "ARRIVAL AT (12:00)",
+                "fa": "اعلام ورود (۱۲:۰۰)"
+              },
+              {
+                "en": "BAGGAGE CLOSED (12:11)",
+                "fa": "پایان تحویل بار (۱۲:۱۱)"
+              }
+            ],
+            "belt": [
+              null,
+              "1, 2"
             ]
           }
         }
@@ -1494,17 +1537,20 @@
       "flight_type": null,
       "scheduled": "2027-01-01T11:55:00",
       "estimated": "2027-01-01T11:55:00",
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2027-01-01T12:04:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Estimated Landing",
-        "fa": "اعلام ورود"
+        "en": "Baggage",
+        "fa": "تحویل بار"
       },
       "board_status": {
-        "en": "ARRIVAL AT (11:55)",
-        "fa": "اعلام ورود (۱۱:۵۵)"
+        "en": "Baggage (5)",
+        "fa": "تحویل بار (۵)"
       },
-      "belt": null,
+      "belt": "5",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T13:43:02+03:30",
@@ -1541,6 +1587,46 @@
                 "en": "ARRIVAL AT (11:55)",
                 "fa": "اعلام ورود (۱۱:۵۵)"
               }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T12:14:04+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T12:04:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "ARRIVAL AT (11:55)",
+                "fa": "اعلام ورود (۱۱:۵۵)"
+              },
+              {
+                "en": "Baggage (5)",
+                "fa": "تحویل بار (۵)"
+              }
+            ],
+            "belt": [
+              null,
+              "5"
             ]
           }
         }
@@ -3949,18 +4035,18 @@
       "flight_type": null,
       "scheduled": "2027-01-01T10:40:00",
       "estimated": "2027-01-01T11:10:00",
-      "actual": null,
+      "actual": "2027-01-01T12:04:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "اعلام تاخیر"
+        "en": "Departed",
+        "fa": "پرواز کرد"
       },
       "remark": {
         "en": "Ready to Depart",
         "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "Ready For Departure",
-        "fa": "آماده پرواز"
+        "en": "DEPARTED (12:04)",
+        "fa": "پرواز کرد (۱۲:۰۴)"
       },
       "gate": "8",
       "check_in_text": "41, 42",
@@ -4114,6 +4200,35 @@
               {
                 "en": "Ready For Departure",
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T12:14:04+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T12:04:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "اعلام تاخیر"
+              },
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "DEPARTED (12:04)",
+                "fa": "پرواز کرد (۱۲:۰۴)"
               }
             ]
           }
@@ -4501,15 +4616,18 @@
       "flight_type": null,
       "scheduled": "2027-01-01T11:10:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2027-01-01T12:12:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پرواز کرد"
+      },
       "remark": {
         "en": "Ready to Depart",
         "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "Ready For Departure",
-        "fa": "آماده پرواز"
+        "en": "DEPARTED (12:12)",
+        "fa": "پرواز کرد (۱۲:۱۲)"
       },
       "gate": "5",
       "check_in_text": "5, 6",
@@ -4637,6 +4755,32 @@
               {
                 "en": "Ready For Departure",
                 "fa": "آماده پرواز"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T12:14:04+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T12:12:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پرواز کرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              },
+              {
+                "en": "DEPARTED (12:12)",
+                "fa": "پرواز کرد (۱۲:۱۲)"
               }
             ]
           }
@@ -5002,12 +5146,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Gate Closed",
-        "fa": "درب خروج بسته شد"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "GATE CLOSED",
-        "fa": "درب خروج بسته شد"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "11",
       "check_in_text": "31, 32, 30",
@@ -5139,6 +5283,31 @@
               {
                 "en": "GATE CLOSED",
                 "fa": "درب خروج بسته شد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T12:14:04+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Gate Closed",
+                "fa": "درب خروج بسته شد"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "GATE CLOSED",
+                "fa": "درب خروج بسته شد"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
               }
             ]
           }
