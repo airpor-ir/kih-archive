@@ -4654,17 +4654,20 @@
       "flight_type": null,
       "scheduled": "2027-01-01T18:20:00",
       "estimated": "2027-01-01T18:35:00",
-      "actual": null,
-      "dispatch_status": null,
+      "actual": "2027-01-01T18:37:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Estimated Landing",
-        "fa": "اعلام ورود"
+        "en": "Baggage",
+        "fa": "تحویل بار"
       },
       "board_status": {
-        "en": "ARRIVAL AT (18:35)",
-        "fa": "اعلام ورود (۱۸:۳۵)"
+        "en": "Baggage (4)",
+        "fa": "تحویل بار (۴)"
       },
-      "belt": null,
+      "belt": "4",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T13:43:02+03:30",
@@ -4701,6 +4704,46 @@
                 "en": "ARRIVAL AT (18:35)",
                 "fa": "اعلام ورود (۱۸:۳۵)"
               }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T18:43:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T18:37:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage",
+                "fa": "تحویل بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "ARRIVAL AT (18:35)",
+                "fa": "اعلام ورود (۱۸:۳۵)"
+              },
+              {
+                "en": "Baggage (4)",
+                "fa": "تحویل بار (۴)"
+              }
+            ],
+            "belt": [
+              null,
+              "4"
             ]
           }
         }
@@ -4783,16 +4826,16 @@
       },
       "flight_type": null,
       "scheduled": "2027-01-01T18:40:00",
-      "estimated": null,
+      "estimated": "2027-01-01T19:25:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "ARRIVAL AT (19:25)",
+        "fa": "اعلام ورود (۱۹:۲۵)"
       },
       "belt": null,
       "board_registration": null,
@@ -4800,7 +4843,41 @@
       "first_seen": "2026-12-31T13:43:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T18:43:31+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T19:25:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "ARRIVAL AT (19:25)",
+                "fa": "اعلام ورود (۱۹:۲۵)"
+              }
+            ]
+          }
+        }
+      ]
     },
     "193509": {
       "flight_number": "LMB2008",
@@ -12101,12 +12178,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (3 , 4 ) | ID Control (3 , 4)",
-        "fa": "پذیرش (۳ ، ۴ ) | تشخیص هویت (۳ ، ۴)"
+        "en": "CHECK IN (3 , 4 ) | ID Control (3 , 4) | GATE (2)",
+        "fa": "پذیرش (۳ ، ۴ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۲)"
       },
       "gate": "2",
       "check_in_text": "3, 4",
@@ -12185,6 +12262,31 @@
             "id_control": [
               null,
               "3, 4"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T18:43:31+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (3 , 4 ) | ID Control (3 , 4)",
+                "fa": "پذیرش (۳ ، ۴ ) | تشخیص هویت (۳ ، ۴)"
+              },
+              {
+                "en": "CHECK IN (3 , 4 ) | ID Control (3 , 4) | GATE (2)",
+                "fa": "پذیرش (۳ ، ۴ ) | تشخیص هویت (۳ ، ۴) | درب خروج (۲)"
+              }
             ]
           }
         }
