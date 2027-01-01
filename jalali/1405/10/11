@@ -7002,12 +7002,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "درب خروج"
       },
       "board_status": {
-        "en": "CHECK IN (7 , 9)",
-        "fa": "پذیرش (۷ ، ۹)"
+        "en": "CHECK IN (7 , 9) | GATE (3)",
+        "fa": "پذیرش (۷ ، ۹) | درب خروج (۳)"
       },
       "gate": null,
       "check_in_text": "7, 9",
@@ -7062,6 +7062,31 @@
               {
                 "en": "Check-in Closed",
                 "fa": "پایان پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T14:13:52+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "درب خروج"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (7 , 9)",
+                "fa": "پذیرش (۷ ، ۹)"
+              },
+              {
+                "en": "CHECK IN (7 , 9) | GATE (3)",
+                "fa": "پذیرش (۷ ، ۹) | درب خروج (۳)"
               }
             ]
           }
@@ -7341,16 +7366,16 @@
         "fa": "اعلام تاخیر"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش"
+        "en": "ID Control",
+        "fa": "تشخیص هویت"
       },
       "board_status": {
-        "en": "CHECK IN (29 , 30 , 31 ) | Delayed Until (15:15)",
-        "fa": "پذیرش (۲۹ ، ۳۰ ، ۳۱ ) | اعلام تاخیر (۱۵:۱۵)"
+        "en": "CHECK IN (29 , 30 , 31 ) | ID Control (5 , 6) | Delayed Until (15:15)",
+        "fa": "پذیرش (۲۹ ، ۳۰ ، ۳۱ ) | تشخیص هویت (۵ ، ۶) | اعلام تاخیر (۱۵:۱۵)"
       },
       "gate": "10",
       "check_in_text": "29, 30, 31",
-      "id_control": null,
+      "id_control": "5, 6",
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T13:43:02+03:30",
@@ -7439,6 +7464,35 @@
               "29, 30, 31"
             ]
           }
+        },
+        {
+          "at": "2027-01-01T14:13:52+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              },
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (29 , 30 , 31 ) | Delayed Until (15:15)",
+                "fa": "پذیرش (۲۹ ، ۳۰ ، ۳۱ ) | اعلام تاخیر (۱۵:۱۵)"
+              },
+              {
+                "en": "CHECK IN (29 , 30 , 31 ) | ID Control (5 , 6) | Delayed Until (15:15)",
+                "fa": "پذیرش (۲۹ ، ۳۰ ، ۳۱ ) | تشخیص هویت (۵ ، ۶) | اعلام تاخیر (۱۵:۱۵)"
+              }
+            ],
+            "id_control": [
+              null,
+              "5, 6"
+            ]
+          }
         }
       ]
     },
@@ -7460,13 +7514,16 @@
         "en": "Delayed",
         "fa": "اعلام تاخیر"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش"
+      },
       "board_status": {
-        "en": "Delayed Until (16:00)",
-        "fa": "اعلام تاخیر (۱۶:۰۰)"
+        "en": "CHECK IN (33 , 34 ) | Delayed Until (16:00)",
+        "fa": "پذیرش (۳۳ ، ۳۴ ) | اعلام تاخیر (۱۶:۰۰)"
       },
       "gate": "11",
-      "check_in_text": null,
+      "check_in_text": "33, 34",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
@@ -7509,6 +7566,32 @@
                 "en": "Delayed Until (16:00)",
                 "fa": "اعلام تاخیر (۱۶:۰۰)"
               }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T14:13:52+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "Delayed Until (16:00)",
+                "fa": "اعلام تاخیر (۱۶:۰۰)"
+              },
+              {
+                "en": "CHECK IN (33 , 34 ) | Delayed Until (16:00)",
+                "fa": "پذیرش (۳۳ ، ۳۴ ) | اعلام تاخیر (۱۶:۰۰)"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "33, 34"
             ]
           }
         }
@@ -7604,17 +7687,17 @@
       "scheduled": "2027-01-01T15:30:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش"
       },
-      "remark": null,
       "board_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "CHECK IN (13 , 14 , 15)",
+        "fa": "پذیرش (۱۳ ، ۱۴ ، ۱۵)"
       },
       "gate": "6",
-      "check_in_text": null,
+      "check_in_text": "13, 14, 15",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": null,
@@ -7628,6 +7711,39 @@
             "gate": [
               null,
               "6"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T14:13:52+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "CHECK IN (13 , 14 , 15)",
+                "fa": "پذیرش (۱۳ ، ۱۴ ، ۱۵)"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "13, 14, 15"
             ]
           }
         }
