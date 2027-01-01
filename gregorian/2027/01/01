@@ -15148,12 +15148,12 @@
         "fa": "اعلام تاخیر"
       },
       "remark": {
-        "en": "ID Control",
-        "fa": "تشخیص هویت"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
-        "en": "CHECK IN (32 , 31 ) | ID Control (3 , 4) | Delayed Until (22:25)",
-        "fa": "پذیرش (۳۲ ، ۳۱ ) | تشخیص هویت (۳ ، ۴) | اعلام تاخیر (۲۲:۲۵)"
+        "en": "Ready For Departure",
+        "fa": "آماده پرواز"
       },
       "gate": "2",
       "check_in_text": "32, 31",
@@ -15273,6 +15273,31 @@
             "id_control": [
               null,
               "3, 4"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T22:23:31+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "ID Control",
+                "fa": "تشخیص هویت"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": "CHECK IN (32 , 31 ) | ID Control (3 , 4) | Delayed Until (22:25)",
+                "fa": "پذیرش (۳۲ ، ۳۱ ) | تشخیص هویت (۳ ، ۴) | اعلام تاخیر (۲۲:۲۵)"
+              },
+              {
+                "en": "Ready For Departure",
+                "fa": "آماده پرواز"
+              }
             ]
           }
         }
