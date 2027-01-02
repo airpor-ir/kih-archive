@@ -76,7 +76,7 @@
       "type": "AT76",
       "icao24": "73268a",
       "tracked_from": "2026-12-31T11:03:00+03:30",
-      "tracked_to": "2026-12-31T11:03:00+03:30",
+      "tracked_to": "2026-12-31T12:13:58+03:30",
       "sources": [
         "flightradar24"
       ]
@@ -87,7 +87,7 @@
       "type": "B735",
       "icao24": "731a71",
       "tracked_from": "2026-12-31T11:26:27+03:30",
-      "tracked_to": "2026-12-31T11:26:27+03:30",
+      "tracked_to": "2026-12-31T12:14:34+03:30",
       "sources": [
         "flightradar24"
       ]
