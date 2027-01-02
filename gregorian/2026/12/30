@@ -1053,8 +1053,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-02T09:53:42+03:30",
+      "gone_at": "2027-01-02T10:13:29+03:30",
       "history": []
     },
     "193341": {
@@ -1089,8 +1089,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-02T09:53:42+03:30",
+      "gone_at": "2027-01-02T10:13:29+03:30",
       "history": []
     },
     "192953": {
@@ -1125,8 +1125,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T21:17:31+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-02T09:53:42+03:30",
+      "gone_at": "2027-01-02T10:13:29+03:30",
       "history": []
     },
     "193323": {
